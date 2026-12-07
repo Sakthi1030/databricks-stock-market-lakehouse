@@ -1,0 +1,4133 @@
+{
+ "market_date": "2026-12-07",
+ "run_at": "2026-12-07T13:58:00.000349+05:30",
+ "target_pct": 1.0,
+ "indices": {
+  "NIFTY 50": {
+   "price": 25754.85,
+   "change_pct": 0.22,
+   "sparkline": [
+    25044.65,
+    25255.05,
+    25299.35,
+    25144.3,
+    25291.1,
+    25387.4,
+    25227.95,
+    25514.3,
+    25800.6,
+    25349.65,
+    25819.25,
+    25884.5,
+    25607.2,
+    26150.55,
+    25893.25,
+    25670.0,
+    25648.5,
+    25698.9,
+    25754.85
+   ]
+  },
+  "NIFTY Bank": {
+   "price": 63901.95,
+   "change_pct": -0.34,
+   "sparkline": [
+    59741.25,
+    60792.4,
+    61518.5,
+    61034.1,
+    61575.9,
+    62273.25,
+    62038.65,
+    63063.0,
+    64635.2,
+    62585.35,
+    63703.25,
+    63535.3,
+    63040.9,
+    64787.15,
+    64168.05,
+    63785.55,
+    63275.7,
+    64118.75,
+    63901.95
+   ]
+  },
+  "Sensex": {
+   "price": 83961.76,
+   "change_pct": 0.2,
+   "sparkline": [
+    81106.65,
+    81879.4,
+    81911.01,
+    81592.45,
+    82104.79,
+    82532.19,
+    82031.81,
+    83021.75,
+    83919.71,
+    82435.99,
+    83938.28,
+    84328.59,
+    83339.26,
+    85021.02,
+    84483.08,
+    83630.69,
+    83367.37,
+    83796.94,
+    83961.76
+   ]
+  }
+ },
+ "stats": {
+  "headlines": 207,
+  "matched_stocks": 66,
+  "by_source": {
+   "nse": 81,
+   "rss": 53,
+   "google_news": 73,
+   "reddit": 0
+  },
+  "classified_by_gemini": 207
+ },
+ "candidates": [
+  {
+   "symbol": "HGINFRA",
+   "name": "H.G. Infra Engineering Limited",
+   "news_ids": [
+    "7d8ee1acc604560b",
+    "aada713e45d0fdc1",
+    "9748cdbb06a24a9e"
+   ],
+   "news_score": 95.4,
+   "reach_rate": 0.44166666666666665,
+   "day_change_pct": 1.16,
+   "volume_ratio": 266.67,
+   "avg_traded_value_cr": 2.74,
+   "price": 399.8,
+   "prev_close": 395.2,
+   "target_price": 403.8,
+   "scores": {
+    "news": 95.4,
+    "reach": 40.3,
+    "momentum": 74.8,
+    "volume": 100.0
+   },
+   "score": 79.2,
+   "rank": 1,
+   "is_pick": true,
+   "skip_reason": "",
+   "catalysts": [
+    "order_win"
+   ],
+   "headline": "H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?",
+   "sparkline": [
+    390.3,
+    381.0,
+    377.65,
+    379.45,
+    380.35,
+    387.3,
+    379.65,
+    394.95,
+    389.4,
+    381.55,
+    402.1,
+    400.55,
+    401.95,
+    415.45,
+    413.65,
+    410.8,
+    406.8,
+    406.65,
+    399.35,
+    400.1,
+    395.8,
+    392.7,
+    396.5,
+    397.9,
+    400.05,
+    394.35,
+    399.6,
+    394.85,
+    392.85,
+    395.2,
+    399.8
+   ]
+  },
+  {
+   "symbol": "COFORGE",
+   "name": "Coforge Limited",
+   "news_ids": [
+    "0bde58d5a8886586",
+    "65fcd7bf076fec31"
+   ],
+   "news_score": 61.1,
+   "reach_rate": 0.65,
+   "day_change_pct": 5.81,
+   "volume_ratio": 1.03,
+   "avg_traded_value_cr": 986.45,
+   "price": 2245.2,
+   "prev_close": 2122.0,
+   "target_price": 2267.65,
+   "scores": {
+    "news": 61.1,
+    "reach": 75.0,
+    "momentum": 42.9,
+    "volume": 34.8
+   },
+   "score": 57.9,
+   "rank": 2,
+   "is_pick": true,
+   "skip_reason": "",
+   "catalysts": [
+    "expansion",
+    "macro"
+   ],
+   "headline": "Nifty IT index jumps 3%, hits over 9-mth high; LTM, Coforge rally up to 5%",
+   "sparkline": [
+    1908.8,
+    1900.5,
+    1993.0,
+    1997.0,
+    1961.9,
+    1962.0,
+    2045.0,
+    2099.0,
+    2060.8,
+    2060.0,
+    2079.0,
+    2076.0,
+    2047.0,
+    2017.5,
+    2034.0,
+    2028.0,
+    2010.0,
+    2041.0,
+    2049.0,
+    2041.0,
+    2086.7,
+    2142.3,
+    2060.0,
+    2000.0,
+    2071.0,
+    2099.9,
+    2082.0,
+    2063.0,
+    2065.0,
+    2122.0,
+    2245.2
+   ]
+  },
+  {
+   "symbol": "APOLLO",
+   "name": "Apollo Micro Systems Limited",
+   "news_ids": [
+    "8baf3386f15f742a",
+    "324372e78fc7cd59",
+    "f0733e45c3742108",
+    "16bd8b7a7eeae802"
+   ],
+   "news_score": 59.7,
+   "reach_rate": 0.7166666666666667,
+   "day_change_pct": -1.17,
+   "volume_ratio": 0.75,
+   "avg_traded_value_cr": 494.18,
+   "price": 442.3,
+   "prev_close": 447.55,
+   "target_price": 446.72,
+   "scores": {
+    "news": 59.7,
+    "reach": 86.1,
+    "momentum": 28.3,
+    "volume": 19.5
+   },
+   "score": 55.6,
+   "rank": 3,
+   "is_pick": true,
+   "skip_reason": "",
+   "catalysts": [
+    "order_win"
+   ],
+   "headline": "Apollo Micro Wins ₹439.77 Cr Orders; Shares Rise 0.55%",
+   "sparkline": [
+    388.7,
+    374.75,
+    410.9,
+    425.4,
+    414.9,
+    421.55,
+    398.75,
+    397.8,
+    401.2,
+    435.1,
+    434.65,
+    413.65,
+    414.05,
+    454.15,
+    440.1,
+    475.6,
+    470.6,
+    458.35,
+    447.5,
+    449.25,
+    427.7,
+    425.35,
+    419.9,
+    428.8,
+    435.5,
+    440.05,
+    437.5,
+    439.45,
+    454.8,
+    447.55,
+    442.3
+   ]
+  },
+  {
+   "symbol": "HAL",
+   "name": "Hindustan Aeronautics Limited",
+   "news_ids": [
+    "f93c53e8f4fba76e",
+    "fa59cc1cbeef7356",
+    "dceb5725db77b7de"
+   ],
+   "news_score": 83.2,
+   "reach_rate": 0.4583333333333333,
+   "day_change_pct": -0.38,
+   "volume_ratio": 0.55,
+   "avg_traded_value_cr": 582.3,
+   "price": 5431.5,
+   "prev_close": 5452.0,
+   "target_price": 5485.81,
+   "scores": {
+    "news": 83.2,
+    "reach": 43.1,
+    "momentum": 36.2,
+    "volume": 4.6
+   },
+   "score": 54.3,
+   "rank": 4,
+   "is_pick": true,
+   "skip_reason": "",
+   "catalysts": [
+    "upgrade"
+   ],
+   "headline": "Nomura sees private capex revival in 2027, picks HAL, BEL and GE Vernova T&D; raises HAL target price...",
+   "sparkline": [
+    4875.0,
+    4725.0,
+    4775.0,
+    4855.0,
+    4850.0,
+    4869.9,
+    4853.7,
+    4855.0,
+    4958.6,
+    5079.1,
+    5043.0,
+    4980.0,
+    4999.0,
+    4949.0,
+    4843.4,
+    4809.8,
+    4789.0,
+    4727.0,
+    4675.0,
+    4760.0,
+    4809.0,
+    4780.0,
+    4936.0,
+    4909.6,
+    5074.0,
+    5274.2,
+    5410.0,
+    5460.0,
+    5470.0,
+    5452.0,
+    5431.5
+   ]
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "name": "Bosch Limited",
+   "news_ids": [
+    "32c889e24d8454f0"
+   ],
+   "news_score": 42.4,
+   "reach_rate": 0.5,
+   "day_change_pct": 3.92,
+   "volume_ratio": 2.58,
+   "avg_traded_value_cr": 226.95,
+   "price": 56110.0,
+   "prev_close": 53995.0,
+   "target_price": 56671.1,
+   "scores": {
+    "news": 42.4,
+    "reach": 50.0,
+    "momentum": 71.2,
+    "volume": 78.9
+   },
+   "score": 54.1,
+   "rank": 5,
+   "is_pick": true,
+   "skip_reason": "",
+   "catalysts": [
+    "other"
+   ],
+   "headline": "Bosch hits new high, jumps 5%; stock up 99% from 52-week low",
+   "sparkline": [
+    44070.0,
+    44085.0,
+    44900.0,
+    45600.0,
+    47625.0,
+    47565.0,
+    47200.0,
+    48100.0,
+    49645.0,
+    50925.0,
+    52475.0,
+    50700.0,
+    49550.0,
+    50490.0,
+    50500.0,
+    49390.0,
+    48795.0,
+    49085.0,
+    49170.0,
+    49400.0,
+    49360.0,
+    48800.0,
+    49130.0,
+    48830.0,
+    49170.0,
+    53100.0,
+    53800.0,
+    53810.0,
+    53415.0,
+    53995.0,
+    56110.0
+   ]
+  },
+  {
+   "symbol": "DIXON",
+   "name": "Dixon Technologies (India) Limited",
+   "news_ids": [
+    "3cc2a4f62bd09910"
+   ],
+   "news_score": 39.5,
+   "reach_rate": 0.5916666666666667,
+   "day_change_pct": 4.65,
+   "volume_ratio": 2.22,
+   "avg_traded_value_cr": 406.68,
+   "price": 13380.0,
+   "prev_close": 12785.0,
+   "target_price": 13513.8,
+   "scores": {
+    "news": 39.5,
+    "reach": 65.3,
+    "momentum": 60.2,
+    "volume": 71.7
+   },
+   "score": 53.9,
+   "rank": 6,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "upgrade"
+   ],
+   "headline": "Dixon Technologies shares jump 4% as brokerage sees 28% upside, check target price",
+   "sparkline": [
+    11594.0,
+    11191.0,
+    11161.0,
+    11233.0,
+    11400.0,
+    11488.0,
+    11000.0,
+    12319.0,
+    12270.0,
+    12290.0,
+    12616.0,
+    12625.0,
+    12603.0,
+    12896.0,
+    12992.0,
+    12798.0,
+    12890.0,
+    13081.0,
+    12615.0,
+    13054.0,
+    13120.0,
+    13390.0,
+    12978.0,
+    12718.0,
+    13138.0,
+    13049.0,
+    13300.0,
+    13187.0,
+    13200.0,
+    12785.0,
+    13380.0
+   ]
+  },
+  {
+   "symbol": "GALAXYSURF",
+   "name": "Galaxy Surfactants Limited",
+   "news_ids": [
+    "0e23dacd276869c7"
+   ],
+   "news_score": 12.3,
+   "reach_rate": 0.6916666666666667,
+   "day_change_pct": 1.53,
+   "volume_ratio": 3.99,
+   "avg_traded_value_cr": 8.02,
+   "price": 2268.2,
+   "prev_close": 2234.0,
+   "target_price": 2290.88,
+   "scores": {
+    "news": 12.3,
+    "reach": 81.9,
+    "momentum": 85.9,
+    "volume": 99.9
+   },
+   "score": 53.9,
+   "rank": 7,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buzz"
+   ],
+   "headline": "Stocks to Watch Today, December 7, 2026: Galaxy Surfactants, Zydus Life Science, Oswal Pumps, RACL Geartech and Indian Oil Corporation",
+   "sparkline": [
+    2344.0,
+    2221.6,
+    2174.9,
+    2186.4,
+    2169.7,
+    2172.8,
+    2115.8,
+    2153.0,
+    2246.6,
+    2267.1,
+    2163.1,
+    2179.1,
+    2197.1,
+    2217.4,
+    2230.9,
+    2214.0,
+    2195.1,
+    2210.2,
+    2216.7,
+    2193.4,
+    2154.6,
+    2126.5,
+    1994.5,
+    2038.2,
+    2079.2,
+    2089.7,
+    2160.0,
+    2179.8,
+    2231.5,
+    2234.0,
+    2268.2
+   ]
+  },
+  {
+   "symbol": "PANAMAPET",
+   "name": "Panama Petrochem Limited",
+   "news_ids": [
+    "1c92bc4f308cf327",
+    "bd1309463c890d15"
+   ],
+   "news_score": 62.1,
+   "reach_rate": 0.6916666666666667,
+   "day_change_pct": -3.12,
+   "volume_ratio": 1.06,
+   "avg_traded_value_cr": 6.47,
+   "price": 433.0,
+   "prev_close": 446.95,
+   "target_price": 437.33,
+   "scores": {
+    "news": 62.1,
+    "reach": 81.9,
+    "momentum": 0.0,
+    "volume": 36.1
+   },
+   "score": 53.8,
+   "rank": 8,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buyback_dividend"
+   ],
+   "headline": "Panama Petrochem Limited: Buyback",
+   "sparkline": [
+    461.1,
+    448.2,
+    465.6,
+    500.2,
+    464.55,
+    455.9,
+    450.6,
+    458.6,
+    465.85,
+    458.35,
+    446.2,
+    438.25,
+    443.1,
+    442.6,
+    439.8,
+    438.55,
+    433.55,
+    431.25,
+    423.8,
+    424.7,
+    407.05,
+    412.1,
+    410.15,
+    419.5,
+    439.0,
+    452.75,
+    451.85,
+    463.85,
+    449.2,
+    446.95,
+    433.0
+   ]
+  },
+  {
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Limited",
+   "news_ids": [
+    "4ada1e55807b57f7",
+    "b6d10926d63df717",
+    "f3d07c5175e73ea0",
+    "edd8e62f67424d19",
+    "d85699c802c178e9"
+   ],
+   "news_score": 83.9,
+   "reach_rate": 0.3333333333333333,
+   "day_change_pct": -0.82,
+   "volume_ratio": 1.09,
+   "avg_traded_value_cr": 2269.06,
+   "price": 1330.6,
+   "prev_close": 1341.6,
+   "target_price": 1343.91,
+   "scores": {
+    "news": 83.9,
+    "reach": 22.2,
+    "momentum": 31.8,
+    "volume": 37.5
+   },
+   "score": 53.7,
+   "rank": 9,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "upgrade"
+   ],
+   "headline": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness",
+   "sparkline": [
+    1184.5,
+    1190.0,
+    1201.8,
+    1196.2,
+    1158.0,
+    1167.4,
+    1164.9,
+    1300.0,
+    1307.9,
+    1311.0,
+    1313.4,
+    1320.0,
+    1324.4,
+    1335.4,
+    1339.7,
+    1339.7,
+    1344.8,
+    1367.0,
+    1363.0,
+    1375.6,
+    1377.5,
+    1351.0,
+    1373.9,
+    1396.2,
+    1382.6,
+    1383.4,
+    1369.1,
+    1349.1,
+    1335.7,
+    1341.6,
+    1330.6
+   ]
+  },
+  {
+   "symbol": "SONACOMS",
+   "name": "Sona BLW Precision Forgings Limited",
+   "news_ids": [
+    "d0bd9f4f0e94cc69",
+    "7c9cea45e6f13335"
+   ],
+   "news_score": 43.0,
+   "reach_rate": 0.575,
+   "day_change_pct": 2.32,
+   "volume_ratio": 0.92,
+   "avg_traded_value_cr": 191.53,
+   "price": 980.7,
+   "prev_close": 958.5,
+   "target_price": 990.51,
+   "scores": {
+    "news": 43.0,
+    "reach": 62.5,
+    "momentum": 95.2,
+    "volume": 29.3
+   },
+   "score": 53.7,
+   "rank": 10,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buzz",
+    "upgrade"
+   ],
+   "headline": "Ather Energy, Sona BLW, Sansera: Nomura Raises Targets On 3 EV-Linked Stocks",
+   "sparkline": [
+    764.9,
+    752.85,
+    781.9,
+    851.85,
+    879.45,
+    873.6,
+    890.5,
+    905.95,
+    900.0,
+    893.7,
+    915.25,
+    900.0,
+    924.0,
+    925.0,
+    926.0,
+    919.0,
+    899.0,
+    899.7,
+    889.0,
+    902.1,
+    892.5,
+    886.0,
+    883.15,
+    881.5,
+    879.0,
+    918.9,
+    942.5,
+    939.15,
+    969.0,
+    958.5,
+    980.7
+   ]
+  },
+  {
+   "symbol": "BEL",
+   "name": "Bharat Electronics Limited",
+   "news_ids": [
+    "f93c53e8f4fba76e",
+    "fa59cc1cbeef7356",
+    "dceb5725db77b7de",
+    "46bb19a5cef06206"
+   ],
+   "news_score": 90.6,
+   "reach_rate": 0.375,
+   "day_change_pct": -0.58,
+   "volume_ratio": 0.45,
+   "avg_traded_value_cr": 453.74,
+   "price": 418.1,
+   "prev_close": 420.55,
+   "target_price": 422.28,
+   "scores": {
+    "news": 90.6,
+    "reach": 29.2,
+    "momentum": 34.2,
+    "volume": 0.0
+   },
+   "score": 53.2,
+   "rank": 11,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "upgrade"
+   ],
+   "headline": "Nomura sees private capex revival in 2027, picks HAL, BEL and GE Vernova T&D; raises HAL target price...",
+   "sparkline": [
+    364.5,
+    362.0,
+    363.0,
+    367.95,
+    363.35,
+    370.0,
+    369.9,
+    376.5,
+    380.1,
+    398.0,
+    395.1,
+    396.0,
+    394.55,
+    399.0,
+    404.8,
+    400.85,
+    401.4,
+    399.55,
+    395.8,
+    404.2,
+    402.0,
+    395.8,
+    404.3,
+    404.5,
+    411.45,
+    410.65,
+    419.55,
+    417.5,
+    424.2,
+    420.55,
+    418.1
+   ]
+  },
+  {
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Limited",
+   "news_ids": [
+    "d0bd9f4f0e94cc69"
+   ],
+   "news_score": 35.2,
+   "reach_rate": 0.7916666666666666,
+   "day_change_pct": 0.78,
+   "volume_ratio": 0.57,
+   "avg_traded_value_cr": 102.4,
+   "price": 5140.0,
+   "prev_close": 5100.1,
+   "target_price": 5191.4,
+   "scores": {
+    "news": 35.2,
+    "reach": 98.6,
+    "momentum": 63.4,
+    "volume": 6.3
+   },
+   "score": 50.9,
+   "rank": 12,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "upgrade"
+   ],
+   "headline": "Ather Energy, Sona BLW, Sansera: Nomura Raises Targets On 3 EV-Linked Stocks",
+   "sparkline": [
+    3977.7,
+    3978.0,
+    4147.7,
+    4290.6,
+    4310.0,
+    4270.3,
+    4111.6,
+    4157.4,
+    4225.2,
+    4430.8,
+    4431.8,
+    4322.7,
+    4653.4,
+    4655.1,
+    4701.8,
+    4708.4,
+    4763.6,
+    4614.6,
+    4500.0,
+    4720.9,
+    4798.4,
+    4619.3,
+    4708.5,
+    4685.8,
+    4742.2,
+    4871.1,
+    4966.2,
+    5003.2,
+    5078.3,
+    5100.1,
+    5140.0
+   ]
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "name": "Zydus Lifesciences Limited",
+   "news_ids": [
+    "dc4081ee5ceea70b",
+    "0e23dacd276869c7"
+   ],
+   "news_score": 56.6,
+   "reach_rate": 0.525,
+   "day_change_pct": 0.19,
+   "volume_ratio": 0.81,
+   "avg_traded_value_cr": 159.71,
+   "price": 1190.2,
+   "prev_close": 1188.0,
+   "target_price": 1202.1,
+   "scores": {
+    "news": 56.6,
+    "reach": 54.2,
+    "momentum": 45.7,
+    "volume": 23.2
+   },
+   "score": 49.4,
+   "rank": 13,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "acquisition",
+    "buzz"
+   ],
+   "headline": "Zydus Lifesciences Limited: Press Release",
+   "sparkline": [
+    1135.0,
+    1129.4,
+    1160.4,
+    1172.9,
+    1175.5,
+    1184.4,
+    1245.5,
+    1240.5,
+    1240.6,
+    1188.1,
+    1193.0,
+    1197.9,
+    1215.9,
+    1199.5,
+    1206.0,
+    1189.9,
+    1192.0,
+    1204.2,
+    1202.0,
+    1202.9,
+    1200.0,
+    1199.5,
+    1236.0,
+    1194.2,
+    1156.9,
+    1177.4,
+    1195.4,
+    1199.0,
+    1205.8,
+    1188.0,
+    1190.2
+   ]
+  },
+  {
+   "symbol": "TECHM",
+   "name": "Tech Mahindra Limited",
+   "news_ids": [
+    "b0ba3223edec6b05",
+    "9e56f12d8bdddadc"
+   ],
+   "news_score": 34.8,
+   "reach_rate": 0.5166666666666667,
+   "day_change_pct": 4.82,
+   "volume_ratio": 2.42,
+   "avg_traded_value_cr": 398.27,
+   "price": 957.95,
+   "prev_close": 913.9,
+   "target_price": 967.53,
+   "scores": {
+    "news": 34.8,
+    "reach": 52.8,
+    "momentum": 57.7,
+    "volume": 75.8
+   },
+   "score": 48.9,
+   "rank": 14,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buzz"
+   ],
+   "headline": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
+   "sparkline": [
+    914.55,
+    895.0,
+    897.5,
+    905.7,
+    888.3,
+    884.8,
+    895.4,
+    893.45,
+    894.55,
+    891.5,
+    911.35,
+    915.5,
+    902.5,
+    894.25,
+    887.0,
+    882.0,
+    888.2,
+    881.0,
+    875.0,
+    861.5,
+    873.1,
+    888.75,
+    900.6,
+    927.35,
+    906.95,
+    950.5,
+    924.45,
+    906.5,
+    896.0,
+    913.9,
+    957.95
+   ]
+  },
+  {
+   "symbol": "ASHOKLEY",
+   "name": "Ashok Leyland Limited",
+   "news_ids": [
+    "09cbca8ae90d70eb",
+    "9d9aceddfd3e35a8"
+   ],
+   "news_score": 46.8,
+   "reach_rate": 0.5333333333333333,
+   "day_change_pct": 0.61,
+   "volume_ratio": 0.97,
+   "avg_traded_value_cr": 467.35,
+   "price": 149.39,
+   "prev_close": 148.48,
+   "target_price": 150.88,
+   "scores": {
+    "news": 46.8,
+    "reach": 55.6,
+    "momentum": 58.3,
+    "volume": 31.9
+   },
+   "score": 48.5,
+   "rank": 15,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buyback_dividend",
+    "expansion"
+   ],
+   "headline": "Ashok Leyland Limited: Updates",
+   "sparkline": [
+    146.03,
+    144.95,
+    141.9,
+    142.0,
+    144.85,
+    145.0,
+    144.82,
+    149.2,
+    152.74,
+    154.03,
+    170.21,
+    172.09,
+    174.86,
+    173.9,
+    173.95,
+    169.2,
+    167.49,
+    160.5,
+    162.45,
+    166.15,
+    163.35,
+    158.7,
+    158.0,
+    156.15,
+    151.42,
+    152.22,
+    148.1,
+    151.78,
+    150.33,
+    148.48,
+    149.39
+   ]
+  },
+  {
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Limited",
+   "news_ids": [
+    "9e56f12d8bdddadc"
+   ],
+   "news_score": 34.8,
+   "reach_rate": 0.5583333333333333,
+   "day_change_pct": 4.52,
+   "volume_ratio": 1.63,
+   "avg_traded_value_cr": 933.78,
+   "price": 2661.1,
+   "prev_close": 2546.0,
+   "target_price": 2687.71,
+   "scores": {
+    "news": 34.8,
+    "reach": 59.7,
+    "momentum": 62.2,
+    "volume": 56.8
+   },
+   "score": 48.4,
+   "rank": 16,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buzz"
+   ],
+   "headline": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
+   "sparkline": [
+    2506.9,
+    2530.0,
+    2535.0,
+    2496.9,
+    2460.0,
+    2478.0,
+    2502.6,
+    2501.7,
+    2499.1,
+    2436.0,
+    2495.7,
+    2498.5,
+    2475.4,
+    2472.1,
+    2442.4,
+    2407.5,
+    2405.0,
+    2406.6,
+    2379.5,
+    2342.7,
+    2376.2,
+    2460.0,
+    2517.3,
+    2640.3,
+    2572.5,
+    2600.2,
+    2625.1,
+    2522.3,
+    2500.0,
+    2546.0,
+    2661.1
+   ]
+  },
+  {
+   "symbol": "GAIL",
+   "name": "GAIL (India) Limited",
+   "news_ids": [
+    "db7c14ae0f438b3a"
+   ],
+   "news_score": 32.9,
+   "reach_rate": 0.425,
+   "day_change_pct": 2.25,
+   "volume_ratio": 1.83,
+   "avg_traded_value_cr": 209.18,
+   "price": 196.6,
+   "prev_close": 192.28,
+   "target_price": 198.57,
+   "scores": {
+    "news": 32.9,
+    "reach": 37.5,
+    "momentum": 96.2,
+    "volume": 62.4
+   },
+   "score": 48.0,
+   "rank": 17,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "upgrade"
+   ],
+   "headline": "GAIL India Target Price Raised By ICICI Securities On Valuation Comfort; Check Potential Upside",
+   "sparkline": [
+    168.49,
+    163.96,
+    168.28,
+    165.68,
+    164.78,
+    165.17,
+    167.91,
+    177.0,
+    181.75,
+    186.22,
+    185.99,
+    185.79,
+    188.0,
+    189.9,
+    187.91,
+    188.0,
+    187.0,
+    187.0,
+    190.0,
+    192.1,
+    191.44,
+    185.6,
+    187.5,
+    188.0,
+    185.0,
+    190.63,
+    190.92,
+    189.44,
+    189.96,
+    192.28,
+    196.6
+   ]
+  },
+  {
+   "symbol": "LTTS",
+   "name": "L&T Technology Services Limited",
+   "news_ids": [
+    "9d9aceddfd3e35a8"
+   ],
+   "news_score": 14.2,
+   "reach_rate": 0.6583333333333333,
+   "day_change_pct": 3.26,
+   "volume_ratio": 1.93,
+   "avg_traded_value_cr": 49.01,
+   "price": 4477.6,
+   "prev_close": 4336.3,
+   "target_price": 4522.38,
+   "scores": {
+    "news": 14.2,
+    "reach": 76.4,
+    "momentum": 81.1,
+    "volume": 65.0
+   },
+   "score": 47.4,
+   "rank": 18,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "buyback_dividend"
+   ],
+   "headline": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
+   "sparkline": [
+    3954.8,
+    3910.3,
+    4035.6,
+    4174.2,
+    4088.1,
+    4182.6,
+    4280.2,
+    4225.7,
+    4224.0,
+    4133.5,
+    4225.6,
+    4259.7,
+    4202.2,
+    4227.6,
+    4266.9,
+    4247.2,
+    4226.0,
+    4208.0,
+    4095.7,
+    4036.0,
+    4082.5,
+    4222.6,
+    4178.0,
+    4245.2,
+    4227.2,
+    4418.8,
+    4403.5,
+    4359.4,
+    4358.8,
+    4336.3,
+    4477.6
+   ]
+  },
+  {
+   "symbol": "REFEX",
+   "name": "Refex Industries Limited",
+   "news_ids": [
+    "9e594d798957cc7d"
+   ],
+   "news_score": 30.7,
+   "reach_rate": 0.6833333333333333,
+   "day_change_pct": 0.32,
+   "volume_ratio": 0.93,
+   "avg_traded_value_cr": 15.32,
+   "price": 209.99,
+   "prev_close": 209.33,
+   "target_price": 212.09,
+   "scores": {
+    "news": 30.7,
+    "reach": 80.6,
+    "momentum": 49.6,
+    "volume": 29.8
+   },
+   "score": 45.9,
+   "rank": 19,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "order_win"
+   ],
+   "headline": "Refex Industries Limited: Bagging/Receiving of orders/contracts",
+   "sparkline": [
+    235.45,
+    226.55,
+    225.5,
+    232.3,
+    222.65,
+    222.3,
+    212.05,
+    218.18,
+    217.96,
+    222.36,
+    231.28,
+    226.25,
+    229.63,
+    234.18,
+    235.56,
+    232.77,
+    230.3,
+    224.26,
+    219.1,
+    218.4,
+    212.63,
+    209.86,
+    203.17,
+    202.19,
+    206.27,
+    202.96,
+    202.8,
+    205.56,
+    203.1,
+    209.33,
+    209.99
+   ]
+  },
+  {
+   "symbol": "VARROC",
+   "name": "Varroc Engineering Limited",
+   "news_ids": [
+    "5a36af6937ccd465"
+   ],
+   "news_score": 33.3,
+   "reach_rate": 0.725,
+   "day_change_pct": -1.44,
+   "volume_ratio": 0.77,
+   "avg_traded_value_cr": 14.92,
+   "price": 816.0,
+   "prev_close": 827.9,
+   "target_price": 824.16,
+   "scores": {
+    "news": 33.3,
+    "reach": 87.5,
+    "momentum": 25.6,
+    "volume": 20.8
+   },
+   "score": 43.8,
+   "rank": 20,
+   "is_pick": false,
+   "skip_reason": "",
+   "catalysts": [
+    "approval"
+   ],
+   "headline": "Varroc Engineering Limited: Press Release",
+   "sparkline": [
+    791.0,
+    764.25,
+    778.55,
+    805.45,
+    807.5,
+    804.4,
+    766.2,
+    791.5,
+    789.4,
+    779.15,
+    789.6,
+    792.85,
+    805.85,
+    823.05,
+    829.8,
+    838.7,
+    819.3,
+    835.9,
+    821.8,
+    819.45,
+    798.85,
+    790.85,
+    795.4,
+    782.45,
+    783.0,
+    809.55,
+    808.15,
+    816.7,
+    819.35,
+    827.9,
+    816.0
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "b69b28f6ee69ef1c",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "SWAN CORP LIMITED: Spurt in Volume",
+   "url": "https://nsearchives.nseindia.in/corporate/SWANENERGY_07122026130716_Company_Clarification_on_Price_07122026.pdf",
+   "published": "2026-12-07T13:09:15+05:30",
+   "summary": "Significant increase in volume has been observed in SWAN CORP LIMITED. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. SWAN CORP LIMITED has submitted their response.",
+   "symbols": [
+    "SWANCORP"
+   ],
+   "category": "Spurt in Volume",
+   "sentiment": 0.0,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Exchange sought clarification on volume spurt.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "42a14563003f4fc2",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Intellect Design Arena Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/INTELLECT_07122026130617_OBM30102026.pdf",
+   "published": "2026-12-07T13:07:05+05:30",
+   "summary": "Intellect Design Arena Limited has informed the Exchange regarding 'Updates on filing the Financial Results - Q3 FY 2026-27 in Machine Readable Form / Legible copy'.",
+   "symbols": [
+    "INTELLECT"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Submitted machine-readable financial results copy.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1e655d84ea91d19d",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "United Drilling Tools Limited: Awarding of order(s)/contract(s)",
+   "url": "https://nsearchives.nseindia.in/corporate/UNIDT_07122026125750_Intimation.pdf",
+   "published": "2026-12-07T12:58:00+05:30",
+   "summary": "United Drilling Tools Limited has informed the Exchange about Awarding of order(s)/contract(s)",
+   "symbols": [
+    "UNIDT"
+   ],
+   "category": "Awarding of order(s)/contract(s)",
+   "sentiment": 0.5,
+   "impact": 2,
+   "catalyst": "order_win",
+   "reason": "Awarded new contract/order.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "4ba50c2ea5dc3411",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Seamec Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/SEAMECLTD_07122026125642_BSENSEDeploymentSEAMECPRINCESS07122026.pdf",
+   "published": "2026-12-07T12:57:31+05:30",
+   "summary": "Seamec Limited has informed the Exchange regarding 'Intimation on Deployment Status of Vessel \"SEAMEC PRINCESS\" - onhire'.",
+   "symbols": [
+    "SEAMECLTD"
+   ],
+   "category": "Updates",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Vessel SEAMEC PRINCESS is onhire.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "8c1d93c46c04d0be",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "STEEL EXCHANGE INDIA LIMITED: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/STEELXIND_07122026125515_Steel_Exchange_India_Reg30_Intimation_GO_MS_300_Final_Version.pdf",
+   "published": "2026-12-07T12:55:31+05:30",
+   "summary": "STEEL EXCHANGE INDIA LIMITED has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of Government Order (G.O.MS.No. 300) from the Government of Andhra Pradesh for Allotment of Land, Tailor-Made Fiscal Incentives up to Rs. 1,715.50 Crore, and Infrastructure Support for 1.0 MTPA Specialty Green Steel Plant'.",
+   "symbols": [
+    "STEELXIND"
+   ],
+   "category": "Updates",
+   "sentiment": 0.4,
+   "impact": 2,
+   "catalyst": "expansion",
+   "reason": "Received government order for land allotment.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "d3df481311968156",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Mahanagar Telephone Nigam Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/MTNL_07122026125408_SD_SE_07122026.pdf",
+   "published": "2026-12-07T12:54:36+05:30",
+   "summary": "COMPLIANCE WITH REGULATION 30 & 51 OF SEBI (LODR) REGULATIONS, 2015 & SEBI CIRCULAR NO SEBI/HO/CFD/CMD1/CIR/P/2019/140 DATED 21.11.2019 INTIMATION OF DEFAULT IN THE PAYMENT OF PRINCIPAL (INSTALMENT) & INTEREST OF BANKS BY MTNL AS ON 30.11.2026",
+   "symbols": [
+    "MTNL"
+   ],
+   "category": "General Updates",
+   "sentiment": -0.8,
+   "impact": 3,
+   "catalyst": "legal_regulatory",
+   "reason": "Defaulted on principal and interest payments to banks.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "169508f6d108ce2f",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "NIIT Learning Systems Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/NLSL_07122026124931_NLSLPressRelease07122026.pdf",
+   "published": "2026-12-07T12:49:40+05:30",
+   "summary": "Niit Learning Systems Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"NIIT Learning Systems Limited Ranked Among Training Industry s Top 20 IT and Technical Training Companies, 2026\".",
+   "symbols": [
+    "NIITMTS"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.3,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Ranked among Training Industry's Top 20 companies.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a9565003d70807d0",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Setco Automotive Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/SETCO_07122026124406_CorrigendumSEDisclosureSAL07122026.pdf",
+   "published": "2026-12-07T12:44:26+05:30",
+   "summary": "Setco Automotive Limited has informed the Exchange about General Updates",
+   "symbols": [
+    "SETCO"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "General updates filed.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "80c75cdb9f60b22a",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "IGL Spirits Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/IGLSPIRITS_07122026123644_Final_Upload_SE.pdf",
+   "published": "2026-12-07T12:36:58+05:30",
+   "summary": "IGL Spirits Limited has informed the Exchange about General Updates on Evoting on Postal Ballot.",
+   "symbols": [
+    "IGLSPIRITS"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine update on e-voting postal ballot.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "fd1ff7e4f4f674d2",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "IndoStar Capital Finance Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/INDOSTAR_07122026122941_OutcomeQ2_2026.pdf",
+   "published": "2026-12-07T12:34:13+05:30",
+   "summary": "IndoStar Capital Finance Limited has informed the Exchange regarding ''.",
+   "symbols": [
+    "INDOSTAR"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine exchange filing.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "JBF Industries Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T12:33:40+05:30",
+   "summary": "The Exchange has sought clarification from JBF Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: -1. Consolidated Financial Results not submitted The response of the Company is awaited.",
+   "symbols": [
+    "JBFIND"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "5a36af6937ccd465",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Varroc Engineering Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/VARROC_07122026122249_Intimation_award.pdf",
+   "published": "2026-12-07T12:22:58+05:30",
+   "summary": "Varroc Engineering Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Varroc Wins Prestigious Awards for Innovation in Rare-Earth-Free EV Motor Technology\".",
+   "symbols": [
+    "VARROC"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.4,
+   "impact": 2,
+   "catalyst": "approval",
+   "reason": "Won awards for innovation in EV motor technology.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "992032a6616f81af",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Praj Industries Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/PRAJIND_07122026122055_Press_Release_07122026.pdf",
+   "published": "2026-12-07T12:21:04+05:30",
+   "summary": "Praj Industries Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Praj Industries' Technology Scale-up Expertise Enables Global First with SuccessfulDemonstration of Bio-based DMCO Fuel in US Navy Drone Flight\".",
+   "symbols": [
+    "PRAJIND"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.5,
+   "impact": 2,
+   "catalyst": "expansion",
+   "reason": "Successful bio-fuel demonstration in US Navy drone.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "7207c98a876c345f",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Bajaj Finance Limited: Investor Presentation",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf",
+   "published": "2026-12-07T12:18:20+05:30",
+   "summary": "Bajaj Finance Limited has informed the Exchange about Investor Presentation",
+   "symbols": [
+    "BAJFINANCE"
+   ],
+   "category": "Investor Presentation",
+   "sentiment": 0.1,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Submitted investor presentation.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1eee89dcc4ae12ee",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "The State Trading Corporation of India Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/STCINDIA_07122026121741_Intimation_07122026.pdf",
+   "published": "2026-12-07T12:17:54+05:30",
+   "summary": "The State Trading Corporation of India Limited has informed the Exchange about General Updates",
+   "symbols": [
+    "STCINDIA"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "General updates filed.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Diamines & Chemicals Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T12:15:16+05:30",
+   "summary": "The Exchange has sought clarification from Diamines & Chemicals Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "DIAMINESQ"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "SecMark Consultancy Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T12:14:33+05:30",
+   "summary": "The Exchange has sought clarification from Secmark Consultancy Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "SECMARK"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Gravita India Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T12:12:30+05:30",
+   "summary": "The Exchange has sought clarification from Gravita India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "GRAVITA"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "PTC India Financial Services Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T12:11:41+05:30",
+   "summary": "The Exchange has sought clarification from PTC India Financial Services Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "PFS"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c42d6df7c51e010f",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "TVS Motor Company Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_07122026120154_NSEBSETVSJupiter.pdf",
+   "published": "2026-12-07T12:02:08+05:30",
+   "summary": "TVS Motor Company Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"TVS Jupiter Sets a New Benchmark in Safety For Family Mobility\".",
+   "symbols": [
+    "TVSMOTOR"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "TVS Jupiter sets new safety benchmark.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f60ace2272f961a1",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Britannia Industries Limited: Registrar & Share Transfer Agent Update",
+   "url": "https://nsearchives.nseindia.in/corporate/BRITANNIA1_07122026120115_Intimation_Signed.pdf",
+   "published": "2026-12-07T12:01:52+05:30",
+   "summary": "Britannia Industries Limited has informed the Exchange about Registrar & Share Transfer Agent Update",
+   "symbols": [
+    "BRITANNIA"
+   ],
+   "category": "Registrar & Share Transfer Agent Update",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine RTA update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "dc4081ee5ceea70b",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Zydus Lifesciences Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/Cadilahc_07122026115501_PressRelease07122026.pdf",
+   "published": "2026-12-07T12:00:06+05:30",
+   "summary": "Zydus Lifesciences Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Zydus to acquire global rights to Richter's romiplostim biosimilar, strengthening its global biosimilars portfolio\".",
+   "symbols": [
+    "ZYDUSLIFE"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "acquisition",
+   "reason": "Acquiring global rights to romiplostim biosimilar.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "09cbca8ae90d70eb",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Ashok Leyland Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKLEYLAND_07122026115255_50Communication-PriceHikePDF.pdf",
+   "published": "2026-12-07T11:56:18+05:30",
+   "summary": "Ashok Leyland Limited has informed the Exchange regarding 'price increase across its MHCV and LCV range effective January 2027'.",
+   "symbols": [
+    "ASHOKLEY"
+   ],
+   "category": "Updates",
+   "sentiment": 0.4,
+   "impact": 2,
+   "catalyst": "expansion",
+   "reason": "Announced price increase across MHCV and LCV range.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "afa14111f2251701",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "J.Kumar Infraprojects Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/JKInfra_07122026114902_JKIL_SEoutcome.pdf",
+   "published": "2026-12-07T11:50:54+05:30",
+   "summary": "We hereby, as suggested by the NSE, vide their email communication dated December 06, 2026, submit the Machine readable form / legible copy of the Financial Results for the quarter ended as on September 30, 2026, for your record.",
+   "symbols": [
+    "JKIL"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Submitted machine-readable financial results copy.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c337eeacd85ab4a8",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Websol Energy System Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/WEBELSOLAR_07122026114902_Intimation.pdf",
+   "published": "2026-12-07T11:49:19+05:30",
+   "summary": "Websol Energy System Limited has informed the Exchange about incorporation of wholly-owned subsidiary",
+   "symbols": [
+    "WEBELSOLAR"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.3,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Incorporated wholly-owned subsidiary.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "bd255908154a1685",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Vascon Engineers Limited: Bagging/Receiving of orders/contracts",
+   "url": "https://nsearchives.nseindia.in/corporate/VASCONEQ_07122026114026_07122026LetterofIntent_HDFC_Sd.pdf",
+   "published": "2026-12-07T11:40:50+05:30",
+   "summary": "Vascon Engineers Limited has informed the Exchange about Bagging of Order from HDFC Bank Limited amounting to Rs.159.00 Crore",
+   "symbols": [
+    "VASCONEQ"
+   ],
+   "category": "Bagging/Receiving of orders/contracts",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "order_win",
+   "reason": "Bagged order worth Rs. 159 Crore from HDFC Bank.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1c92bc4f308cf327",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Panama Petrochem Limited: Buyback",
+   "url": "https://nsearchives.nseindia.in/corporate/PANAMAPET_07122026113935_nse_doc.zip",
+   "published": "2026-12-07T11:39:47+05:30",
+   "summary": "Panama Petrochem Limited has informed the Exchange about Buyback",
+   "symbols": [
+    "PANAMAPET"
+   ],
+   "category": "Buyback",
+   "sentiment": 0.5,
+   "impact": 2,
+   "catalyst": "buyback_dividend",
+   "reason": "Informed exchange about share buyback.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "bd1309463c890d15",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Panama Petrochem Limited: Public Announcement - Buyback of Shares",
+   "url": "https://nsearchives.nseindia.in/corporate/PANAMAPET_07122026113350_bbpa.pdf",
+   "published": "2026-12-07T11:34:33+05:30",
+   "summary": "Panama Petrochem Limited has informed the Exchange about public Announcement - Buyback of Shares",
+   "symbols": [
+    "PANAMAPET"
+   ],
+   "category": "Public Announcement - Buyback of Shares",
+   "sentiment": 0.5,
+   "impact": 2,
+   "catalyst": "buyback_dividend",
+   "reason": "Issued public announcement for share buyback.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f3a496ef373f4d15",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Baid Finserv Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/20121991_07122026113252_Intimation_.pdf",
+   "published": "2026-12-07T11:33:13+05:30",
+   "summary": "Re-lodgement of transfer requests of physical shares for the month of November, 2026.'.",
+   "symbols": [
+    "BAIDFIN"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine physical share transfer re-lodgement update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9d805c08b9b8cb63",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Akg Exim Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/AKG_07122026112833_Integrated_Financial_Results.pdf",
+   "published": "2026-12-07T11:28:41+05:30",
+   "summary": "Akg Exim Limited has informed the Exchange regarding 'Integrated Financial Results'.",
+   "symbols": [
+    "AKG"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Submitted integrated financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "0bde58d5a8886586",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Coforge Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/COFORGE_07122026112137_IntimationofPressReleasellDecember072026signed.pdf",
+   "published": "2026-12-07T11:21:48+05:30",
+   "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"\"Coforge launches Cereleon, an AI-Native Engineering Organization to Scale Enterprise Transformation\"\".",
+   "symbols": [
+    "COFORGE"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.4,
+   "impact": 2,
+   "catalyst": "expansion",
+   "reason": "Launched Cereleon AI-Native Engineering Organization.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "06614f25cf0d276b",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "DCB Bank Limited: Allotment of Securities",
+   "url": "https://nsearchives.nseindia.in/corporate/ujwal727_07122026111952_BSENSELetterAllotmentOfSharesESOP07122026.pdf",
+   "published": "2026-12-07T11:21:00+05:30",
+   "summary": "DCB Bank Limited has informed the Exchange regarding allotment of 14000 securities pursuant to ESOP/ESPS at its meeting held on December 07, 2026",
+   "symbols": [
+    "DCBBANK"
+   ],
+   "category": "Allotment of Securities",
+   "sentiment": 0.1,
+   "impact": 1,
+   "catalyst": "fund_raise",
+   "reason": "Allotted securities under ESOP.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "86df6316aa6b2150",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Fujiyama Power Systems Limited: Disclosure under SEBI Takeover Regulations",
+   "url": "https://nsearchives.nseindia.in/corporate/team_jfutak_07122026111336_Dis10.pdf",
+   "published": "2026-12-07T11:19:06+05:30",
+   "summary": "Fujiyama Power Systems Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.",
+   "symbols": [
+    "UTLSOLAR"
+   ],
+   "category": "Disclosure under SEBI Takeover Regulations",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Submitted disclosure under takeover regulations.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "b6ff79999bf811fb",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Jay Bharat Maruti Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/JAYBARMARUT_07122026111403_Submission_signed.pdf",
+   "published": "2026-12-07T11:18:39+05:30",
+   "summary": "Jay Bharat Maruti Limited has informed the Exchange regarding \"Intimation of request received w.r.t. Special window for transfer and Demat of Physical Shares during the period from November 05, 2026 to December 04, 2026.",
+   "symbols": [
+    "JAYBARMARU"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine demat of physical shares update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "538cfa8d5d7dc12c",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Ratnaveer Precision Engineering Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/RATNAVEER_07122026111209_Coveringletterwithfinancials_signed.pdf",
+   "published": "2026-12-07T11:12:26+05:30",
+   "summary": "Ratnaveer Precision Engineering Limited has informed the Exchange regarding 'Submission of the Machine Readable / legible copy of Financial Results ended on 30th September 2026'.",
+   "symbols": [
+    "RATNAVEER"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Submitted machine-readable financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "ac13f249435f7182",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Procter & Gamble Hygiene and Health Care Limited: Outcome of Board Meeting",
+   "url": "https://nsearchives.nseindia.in/corporate/PGHH_07122026110411_PGHH_Letter_to_SE-_Post_Board_Meeting_intimation.pdf",
+   "published": "2026-12-07T11:06:22+05:30",
+   "summary": "Procter & Gamble Hygiene and Health Care Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
+   "symbols": [
+    "PGHH"
+   ],
+   "category": "Outcome of Board Meeting",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Board meeting outcome filed.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Akme Fintrade (India) Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T11:01:48+05:30",
+   "summary": "The Exchange has sought clarification from Akme Fintrade (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "AFIL"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1843f92fa27eda4c",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Jubilant Foodworks Limited: Resignation",
+   "url": "https://nsearchives.nseindia.in/corporate/JUBLFOOD_07122026110037_SEIntimationCFO.pdf",
+   "published": "2026-12-07T11:01:31+05:30",
+   "summary": "Jubilant FoodWorks Limited has informed the Exchange regarding Resignation of Ms. Suman S. Hegde as Chief Financial Officer of the Company w.e.f. January 08, 2027.",
+   "symbols": [
+    "JUBLFOOD"
+   ],
+   "category": "Resignation",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "management",
+   "reason": "Chief Financial Officer Suman S. Hegde resigned.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Clean Science and Technology Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T11:00:56+05:30",
+   "summary": "The Exchange has sought clarification from Clean Science And Technology Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "CLEAN"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Coal India Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T11:00:04+05:30",
+   "summary": "The Exchange has sought clarification from Coal India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "COALINDIA"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "results",
+   "reason": "Exchange sought clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9b03f2f991bc3bae",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "West Coast Paper Mills Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/WSTCSTPAPR_07122026105656_cutoffNoticetoSE.pdf",
+   "published": "2026-12-07T10:59:05+05:30",
+   "summary": "West Coast Paper Mills Limited has informed the Exchange regarding 'Cut-Off date for Postal Ballot through e-Voting'.",
+   "symbols": [
+    "WSTCSTPAPR"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine postal ballot e-voting cut-off date update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a8a922009c93246e",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "TCPL Packaging Limited: Spurt in Volume",
+   "url": "https://nsearchives.nseindia.in/corporate/TCPLPACK_07122026103102_NSE_Reply.pdf",
+   "published": "2026-12-07T10:54:52+05:30",
+   "summary": "Significant increase in volume has been observed in TCPL Packaging Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. TCPL Packaging Limited has submitted their response.",
+   "symbols": [
+    "TCPLPACK"
+   ],
+   "category": "Spurt in Volume",
+   "sentiment": 0.0,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Exchange sought clarification regarding volume spurt.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "25126356cd2e2915",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Raymond Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/RAYMOND_07122026105149_RLSEintimationPRsigned.pdf",
+   "published": "2026-12-07T10:54:04+05:30",
+   "summary": "Raymond Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Raymond Limited s Automotive Aftermarket Business Scales to 1,650 SKUs, Targets ₹300 Crore in next few Years\".",
+   "symbols": [
+    "RAYMOND"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Automotive aftermarket scales SKUs targeting higher revenue.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "37d6f3e4a9dd900e",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Onward Technologies Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/MD11015_07122026104924_OTL_Investor_meet_December_7_2026.pdf",
+   "published": "2026-12-07T10:49:38+05:30",
+   "summary": "Onward Technologies Limited has informed the Exchange regarding 'Analyst Meet Presentation'.",
+   "symbols": [
+    "ONWARDTEC"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine analyst meet presentation update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9e594d798957cc7d",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Refex Industries Limited: Bagging/Receiving of orders/contracts",
+   "url": "https://nsearchives.nseindia.in/corporate/REFEX2002_07122026103641_RIL_order_Pond_Ash_07122026.pdf",
+   "published": "2026-12-07T10:37:01+05:30",
+   "summary": "Refex Industries Limited bags a Slab-wise Rate Contract for transportation of Pond Ash from one of the Maharatna Companies under the Ministry of Power",
+   "symbols": [
+    "REFEX"
+   ],
+   "category": "Bagging/Receiving of orders/contracts",
+   "sentiment": 0.4,
+   "impact": 2,
+   "catalyst": "order_win",
+   "reason": "Bags rate contract for transportation of pond ash.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "CREDITACCESS GRAMEEN LIMITED: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:36:15+05:30",
+   "summary": "The Exchange has sought clarification from CREDITACCESS GRAMEEN LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "CREDITACC"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Dr. Reddy's Laboratories Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:34:49+05:30",
+   "summary": "The Exchange has sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "DRREDDY"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "GNA Axles Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:33:19+05:30",
+   "summary": "The Exchange has sought clarification from GNA Axles Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "GNA"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "InfoBeans Technologies Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:31:32+05:30",
+   "summary": "The Exchange has sought clarification from InfoBeans Techno. Ltd. for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "INFOBEAN"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Manba Finance Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:29:50+05:30",
+   "summary": "The Exchange has sought clarification from Manba Finance Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "MANBA"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Nesco Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:28:46+05:30",
+   "summary": "The Exchange has sought clarification from Nesco Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "NESCO"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "SONAM LIMITED: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:27:20+05:30",
+   "summary": "The Exchange has sought clarification from SONAM LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "SONAMLTD"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Steel Strips Wheels Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:26:10+05:30",
+   "summary": "The Exchange has sought clarification from Steel Strips Wheels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "SSWL"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Unicommerce Esolutions Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:25:01+05:30",
+   "summary": "The Exchange has sought clarification from Unicommerce Esolutions Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited.",
+   "symbols": [
+    "UNIECOM"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a2fa3d04b0995b65",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "JHS Svendgaard Laboratories Limited: Clarification - Financial Results",
+   "url": "-",
+   "published": "2026-12-07T10:21:36+05:30",
+   "summary": "The Exchange has sought clarification from JHS Svendgaard Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: -1. Standalone limited review report not submitted -2. Consolidated limited review report not submitted The response of the Company is awaited.",
+   "symbols": [
+    "JHS"
+   ],
+   "category": "Clarification - Financial Results",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "results",
+   "reason": "Routine exchange clarification on financial results.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "d66aa9a1c19dd0ca",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Oil & Natural Gas Corporation Limited: Cessation",
+   "url": "https://nsearchives.nseindia.in/corporate/ONGC_07122026100725_chairmancessation07122026.pdf",
+   "published": "2026-12-07T10:07:51+05:30",
+   "summary": "Oil & Natural Gas Corporation Limited has informed the Exchange regarding Cessation of Mr Arun Kumar Singh as Chairman & CEO of the company w.e.f. December 07, 2026.",
+   "symbols": [
+    "ONGC"
+   ],
+   "category": "Cessation",
+   "sentiment": -0.2,
+   "impact": 2,
+   "catalyst": "management",
+   "reason": "Cessation of Chairman and CEO Arun Kumar Singh.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "b0ba3223edec6b05",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Tech Mahindra Limited: Investor Presentation",
+   "url": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_07122026094243_IntimationforInvestorPresentation_S.pdf",
+   "published": "2026-12-07T09:43:02+05:30",
+   "summary": "Tech Mahindra Limited has informed the Exchange about Investor Presentation",
+   "symbols": [
+    "TECHM"
+   ],
+   "category": "Investor Presentation",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine investor presentation submission.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "268c3e860331e704",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Dilip Buildcon Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/DBL_07122026093948_IntimationUrga.pdf",
+   "published": "2026-12-07T09:40:53+05:30",
+   "summary": "Dilip Buildcon Limited has informed the Exchange regarding 'Received Provisional Completion Certificate for Urga-Pathalgaon Highways Limited'.",
+   "symbols": [
+    "DBL"
+   ],
+   "category": "Updates",
+   "sentiment": 0.3,
+   "impact": 2,
+   "catalyst": "approval",
+   "reason": "Received provisional completion certificate for highways project.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "52857bd95f04757a",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Bajaj Finserv Limited: Investor Presentation",
+   "url": "https://nsearchives.nseindia.in/corporate/walimbelk_07122026090021_BFSinvestorpresentation2026.pdf",
+   "published": "2026-12-07T09:00:38+05:30",
+   "summary": "Bajaj Finserv Limited has informed the Exchange about Investor Presentation",
+   "symbols": [
+    "BAJAJFINSV"
+   ],
+   "category": "Investor Presentation",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine investor presentation submission.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "8baf3386f15f742a",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Apollo Micro Systems Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLO_07122026085518_AMS-Business_Update.pdf",
+   "published": "2026-12-07T08:56:08+05:30",
+   "summary": "Apollo Micro Systems Limited has informed the Exchange about General Updates",
+   "symbols": [
+    "APOLLO"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "General business update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c93bf12dbf09a241",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Blue Cloud Softech Solutions Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/BLUECLOUD_07122026084021_Final_Press_Release.pdf",
+   "published": "2026-12-07T08:55:07+05:30",
+   "summary": "Blue Cloud Softech Solutions Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Blue Cloud Launches BharathEdgeAI, a Hardware-Neutral Sovereign AI Stack for Governments and Enterprises\".",
+   "symbols": [
+    "BLUECLOUDS"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.3,
+   "impact": 2,
+   "catalyst": "expansion",
+   "reason": "Launches sovereign AI stack for enterprises and governments.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "8165ae3bfdd7c682",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Shyam Metalics and Energy Limited: Monthly Business Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/SHYAMMETL_07122026085344_SalesRelease07122026.pdf",
+   "published": "2026-12-07T08:53:54+05:30",
+   "summary": "Shyam Metalics And Energy Limited has informed the Exchange regarding Monthly Business Updates for the month of November 2026",
+   "symbols": [
+    "SHYAMMETL"
+   ],
+   "category": "Monthly Business Updates",
+   "sentiment": 0.1,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Monthly business updates released.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "898a563e14d66889",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Adani Enterprises Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_07122026085335_AELIntimationMediaRelease07122026.pdf",
+   "published": "2026-12-07T08:53:42+05:30",
+   "summary": "Adani Enterprises Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Adani Enterprises to launch its 4th public issue of NCDs of ₹1,000 crore, offering up to 9.25% per annum*\".",
+   "symbols": [
+    "ADANIENT"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.2,
+   "impact": 2,
+   "catalyst": "fund_raise",
+   "reason": "Launching public issue of NCDs worth Rs 1,000 crore.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9766e9404065585e",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "JSW Energy Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_07122026085142_LettertoBSENSE07122026final.pdf",
+   "published": "2026-12-07T08:51:56+05:30",
+   "summary": "Capacity Addition - JSW Energy s installed capacity scales to 15.3 GW approximately 1.9 GW added since April 2026",
+   "symbols": [
+    "JSWENERGY"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.3,
+   "impact": 2,
+   "catalyst": "expansion",
+   "reason": "Installed capacity scales to 15.3 GW with new additions.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "97bb49c4e3c192d0",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Glenmark Pharmaceuticals Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/GLENMARK_07122026083836_SEPressRelease07122026.pdf",
+   "published": "2026-12-07T08:38:57+05:30",
+   "summary": "Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL\".",
+   "symbols": [
+    "GLENMARK"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.3,
+   "impact": 2,
+   "catalyst": "approval",
+   "reason": "Launches Sucralfate Oral Suspension in the USA.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "882ba704fe2c00d3",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Angel One Limited: Monthly Business Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_07122026070720_December072026_Intimation_of_Business_Update.pdf",
+   "published": "2026-12-07T07:07:36+05:30",
+   "summary": "Angel One Limited has informed the Exchange regarding Monthly Business Updates for the month of November 2026",
+   "symbols": [
+    "ANGELONE"
+   ],
+   "category": "Monthly Business Updates",
+   "sentiment": 0.1,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Monthly business performance metrics updated.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "90675bc325eaeea7",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "IDFC First Bank Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/IDFCFIRSTB_07122026064406_IDFCFIRSTB_Investor_Meetings_Dec2026.pdf",
+   "published": "2026-12-07T06:44:32+05:30",
+   "summary": "IDFC First Bank Limited has informed the Exchange about Schedule of Analysts/ Institutional Investors meet - Intimation",
+   "symbols": [
+    "IDFCFIRSTB"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine schedule of analyst meets.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1fb368382999cc51",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "GMR AIRPORTS LIMITED: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/GMRINFRA_06122026231546_06122026-GNIALadhoc_Tariff_ORDER.pdf",
+   "published": "2026-12-06T23:16:56+05:30",
+   "summary": "GMR AIRPORTS LIMITED has informed the Exchange regarding 'Update on Tariff Matter'.",
+   "symbols": [
+    "GMRAIRPORT"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 1,
+   "catalyst": "legal_regulatory",
+   "reason": "Update provided on tariff matter.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "139f3aac9874e50f",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "HDFC Asset Management Company Limited: Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/DEEPTI_06122026222918_NSEBSE_62.pdf",
+   "published": "2026-12-06T22:34:42+05:30",
+   "summary": "HDFC Asset Management Company Limited has informed the Exchange regarding a press release dated December 06, 2026, titled \"HDFC AMC Select Opportunities Fund Announces First Close at more than Rs. 1800 Crore\".",
+   "symbols": [
+    "HDFCAMC"
+   ],
+   "category": "Press Release",
+   "sentiment": 0.3,
+   "impact": 2,
+   "catalyst": "fund_raise",
+   "reason": "Select Opportunities Fund announces first close above Rs 1800 crore.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "71e142b83118b224",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "HEG Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/HEGLTD_06122026222801_Stxintimation_061226_HEG.pdf",
+   "published": "2026-12-06T22:28:59+05:30",
+   "summary": "HEG Limited has informed the Exchange about closure of Trading Window",
+   "symbols": [
+    "HEGRAPHITE"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine trading window closure intimation.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a542ad4533375d8c",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "GNA Axles Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/GNA_06122026215308_DEMISE.pdf",
+   "published": "2026-12-06T21:53:25+05:30",
+   "summary": "GNA Axles Limited has informed the Exchange regarding Death of S. Gursaran Singh - Executive Chairman of the Company on December 6, 2026",
+   "symbols": [
+    "GNA"
+   ],
+   "category": "Updates",
+   "sentiment": -0.4,
+   "impact": 2,
+   "catalyst": "management",
+   "reason": "Passing away of Executive Chairman S. Gursaran Singh.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "953ec6387effff69",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Lalithaa Jewellery Mart Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/LALITHAAJEWELLERY1985_06122026213042_disclosure_under_regulation_30_of_LODR-signed.pdf",
+   "published": "2026-12-06T21:31:32+05:30",
+   "summary": "Lalithaa Jewellery Mart Limited has informed the Exchange regarding 'Inaguration of newshowrooms'.",
+   "symbols": [
+    "LALITHAA"
+   ],
+   "category": "Updates",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Inauguration of new showrooms.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "3a7a0254528c9e48",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "CMI Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/CMICABLES_06122026210152_Reg47_Newspaper.pdf",
+   "published": "2026-12-06T21:02:03+05:30",
+   "summary": "CMI Limited has informed the Exchange about General Updates",
+   "symbols": [
+    "CMICABLES"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "General corporate update.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "fadf86219bc14fe5",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Brightcom Group Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/BCG_06122026192524_InvestorPPT61226merged.pdf",
+   "published": "2026-12-06T19:25:39+05:30",
+   "summary": "Brightcom Group Limited has informed the Exchange regarding 'Investors Presentation '.",
+   "symbols": [
+    "BCG"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Investor presentation released.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "287229f6ee1d2856",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "V-Guard Industries Limited: Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/VGUARD12_06122026145327_Intimationsigined.pdf",
+   "published": "2026-12-06T14:55:09+05:30",
+   "summary": "V-Guard Industries Limited has informed the Exchange regarding 'Update on earlier intimation'.",
+   "symbols": [
+    "VGUARD"
+   ],
+   "category": "Updates",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Update on prior intimation.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "6ab97a7625130a39",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Race Eco Chain Limited: Disclosure of material issue",
+   "url": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_06122026131542_Intimation_Subsidiary.pdf",
+   "published": "2026-12-06T13:15:55+05:30",
+   "summary": "Race Eco Chain Limited has informed regarding Disclosure of Further Investment in Subsidiary",
+   "symbols": [
+    "RACE"
+   ],
+   "category": "Disclosure of material issue",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Disclosure of further investment in subsidiary.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c08cb422838e4b55",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Fertilizers and Chemicals Travancore Limited: Cessation",
+   "url": "https://nsearchives.nseindia.in/corporate/FACT_06122026125558_Stock_Exchange_Intimation_-_cessation.pdf",
+   "published": "2026-12-06T12:56:59+05:30",
+   "summary": "Fertilizers and Chemicals Travancore Limited has informed the Exchange regarding Cessation of Shri Manoj Sethi as Government Nominee Director of the company w.e.f. December 06, 2026.",
+   "symbols": [
+    "FACT"
+   ],
+   "category": "Cessation",
+   "sentiment": -0.1,
+   "impact": 1,
+   "catalyst": "management",
+   "reason": "Cessation of government nominee director.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c7362b6cd6199793",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Aditya Birla Real Estate Limited: Retirement",
+   "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_06122026114954_Intimation.pdf",
+   "published": "2026-12-06T11:50:04+05:30",
+   "summary": "Cessation of Mr. Sunirmal Talukdar as a Independent Director of the Company",
+   "symbols": [
+    "ABREL"
+   ],
+   "category": "Retirement",
+   "sentiment": -0.1,
+   "impact": 1,
+   "catalyst": "management",
+   "reason": "Retirement of an independent director.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "7d6107e57b2649c0",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Krishna Defence and Allied Industries Limited: Resignation",
+   "url": "https://nsearchives.nseindia.in/corporate/KRISHNA_06122026105530_Reg_30_Mayur_Chaudhari_Resignation_signed.pdf",
+   "published": "2026-12-06T10:56:15+05:30",
+   "summary": "Krishna Defence And Allied Industries Limited has informed the Exchange regarding Resignation of Mr Mayur Chaudhari as Senior Management Personnel of the company w.e.f. December 05, 2026.",
+   "symbols": [
+    "KRISHNADEF"
+   ],
+   "category": "Resignation",
+   "sentiment": -0.1,
+   "impact": 1,
+   "catalyst": "management",
+   "reason": "Resignation of senior management personnel.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "8d2c99cc56679e3c",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Indraprastha Gas Limited: Cessation",
+   "url": "https://nsearchives.nseindia.in/corporate/IGL1_06122026104458_IGLCessation06122026.pdf",
+   "published": "2026-12-06T10:45:11+05:30",
+   "summary": "Indraprastha Gas Limited has informed the Exchange regarding Cessation of Mr SHYAM AGRAWAL as Independent Director of the company w.e.f. December 06, 2026.",
+   "symbols": [
+    "IGL"
+   ],
+   "category": "Cessation",
+   "sentiment": -0.1,
+   "impact": 1,
+   "catalyst": "management",
+   "reason": "Cessation of an independent director.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "e441feb0af565d20",
+   "source": "nse",
+   "outlet": "NSE filing",
+   "title": "Brainbees Solutions Limited: General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/BRAINBEES_06122026090210_DisclosureunderReg30_Prospectus.pdf",
+   "published": "2026-12-06T09:02:34+05:30",
+   "summary": "Brainbees Solutions Limited has informed the Exchange about filing of Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited.",
+   "symbols": [
+    "FIRSTCRY"
+   ],
+   "category": "General Updates",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "expansion",
+   "reason": "Subsidiary Swara Baby Products filed prospectus for IPO.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "81c6938c801c6043",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
+   "published": "2026-12-07T11:53:47+05:30",
+   "summary": "Market experts identify five stocks, including Tata Motors CV, Cohance Lifesciences and BDL, with short-term upside potential of up to 20%, based on technical indicators and price patterns.",
+   "symbols": [
+    "TMCV",
+    "BDL"
+   ],
+   "category": "",
+   "sentiment": 0.5,
+   "impact": 1,
+   "catalyst": "upgrade",
+   "reason": "Experts identify short-term upside potential based on technicals.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9d9aceddfd3e35a8",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms",
+   "published": "2026-12-07T11:20:39+05:30",
+   "summary": "Ashok Leyland, L&T Technology Services and Escorts Kubota have steadily increased the share of profits distributed to shareholders over five consecutive years.",
+   "symbols": [
+    "ASHOKLEY",
+    "LTTS",
+    "ESCORTS"
+   ],
+   "category": "",
+   "sentiment": 0.4,
+   "impact": 1,
+   "catalyst": "buyback_dividend",
+   "reason": "Rising dividend payout ratios for five consecutive years.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1238508b985046d4",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Tata Motors among 5 stocks showing White Marubozu pattern",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
+   "published": "2026-12-07T09:35:16+05:30",
+   "summary": "Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's White Marubozu bullish scanner on December 7, indicating strong buying momentum during the session.",
+   "symbols": [
+    "TMCV",
+    "BANKINDIA",
+    "ECLERX"
+   ],
+   "category": "",
+   "sentiment": 0.4,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Featured on White Marubozu bullish scanner indicating momentum.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "96d2a79dfa29dd60",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Ola Electric Mobility among 3 stocks that closed above VWAP",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms",
+   "published": "2026-12-07T09:25:41+05:30",
+   "summary": "When a stock closes above its VWAP, it means its closing price is higher than its volume-weighted average traded price during the day.",
+   "symbols": [
+    "OLAELEC"
+   ],
+   "category": "",
+   "sentiment": 0.3,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Stock closed above its volume-weighted average traded price.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "ea9f2de51a56e649",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Positive Breakout: These 7 stocks close above their 200 DMA",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-7-stocks-close-above-their-200-dma/slideshow/136514304.cms",
+   "published": "2026-12-07T09:25:19+05:30",
+   "summary": "​Seven Nifty 500 stocks, including Tata Chemicals, Tata Motors and Infosys, closed above their respective 200-day moving averages on December 4, signalling a potential positive shift in their long-term price trends.",
+   "symbols": [
+    "TATACHEM",
+    "TMCV",
+    "INFY"
+   ],
+   "category": "",
+   "sentiment": 0.4,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Closed above 200-day moving averages signaling positive trends.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "52ff98ffda01692d",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+   "published": "2026-12-06T14:19:50+05:30",
+   "summary": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potential upside of up to 23% over 12 months.",
+   "symbols": [
+    "BHARTIARTL",
+    "BAJFINANCE"
+   ],
+   "category": "",
+   "sentiment": 0.5,
+   "impact": 1,
+   "catalyst": "upgrade",
+   "reason": "Axis Securities identifies largecap stocks with potential upside.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c0fa8fd6d654f63c",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+   "published": "2026-12-06T13:21:41+05:30",
+   "summary": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and geopolitical unrest. To counteract these challenges, it plans to secure Rs 5,500 crore while halting all scheduled flights until December 10, 2026.",
+   "symbols": [],
+   "category": "",
+   "sentiment": -0.8,
+   "impact": 3,
+   "catalyst": "results",
+   "reason": "Quarterly net loss widens drastically to Rs 705 crore.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "b56f21f98f30ad55",
+   "source": "rss",
+   "outlet": "Economic Times",
+   "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+   "published": "2026-12-06T09:57:33+05:30",
+   "summary": "Four penny stocks from the BSE Smallcap index have fallen between 23% and 71% over six months. The stocks meet specific market capitalisation, share price and trading volume criteria.",
+   "symbols": [
+    "EMPOWER"
+   ],
+   "category": "",
+   "sentiment": -0.6,
+   "impact": 2,
+   "catalyst": "downgrade",
+   "reason": "Penny stock crashed up to 71% in six months.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "773cc5f1b39c5f13",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Gold and silver volatility fuelled MCX’s rally. What happens when it fades?",
+   "url": "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html",
+   "published": "2026-12-07T12:37:55+05:30",
+   "summary": "Record options turnover and rising retail participation have boosted earnings, but moderating bullion volatility could test whether MCX’s near-term growth and rich valuations are sustainable.",
+   "symbols": [
+    "MCX"
+   ],
+   "category": "",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Bullion volatility boosted options turnover and earnings.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a3a4aa1d932ad861",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price",
+   "url": "https://www.livemint.com/market/stock-market-news/kpit-technologies-shares-jump-7-despite-57-fall-in-a-year-buy-or-sell-brokerages-views-target-price-11796624214073.html",
+   "published": "2026-12-07T12:35:38+05:30",
+   "summary": "The IT stock opened at ₹511.40 apiece on NSE today and touched an intraday high of ₹549.95 on December 7.",
+   "symbols": [
+    "KPITTECH"
+   ],
+   "category": "",
+   "sentiment": 0.4,
+   "impact": 2,
+   "catalyst": "buzz",
+   "reason": "Shares jump 7% despite annual drop.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "620aeac2131384e0",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Why SBI Cards stands exposed in a high interest rate environment",
+   "url": "https://www.livemint.com/market/mark-to-market/sbi-cards-share-price-rbi-repo-rate-hike-cost-of-funds-11796621617201.html",
+   "published": "2026-12-07T12:27:10+05:30",
+   "summary": "SBI Cards had 64% of its borrowing mix in the form of working capital loans, which are typically floating rate loans",
+   "symbols": [
+    "SBICARD"
+   ],
+   "category": "",
+   "sentiment": -0.3,
+   "impact": 1,
+   "catalyst": "other",
+   "reason": "Exposed to high interest rates due to floating borrowings.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "44557690ce349ced",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Why is Ola Electric share price falling? Stock down 27% in 6 months | What lies ahead for EV stock? Key levels to watch",
+   "url": "https://www.livemint.com/market/stock-market-news/why-is-ola-electric-share-price-falling-stock-down-27-in-6-months-what-lies-ahead-for-ev-stock-key-levels-to-watch-11796622667249.html",
+   "published": "2026-12-07T11:47:08+05:30",
+   "summary": "Ola Electric shares fell nearly 7% on 7 December as November electric two-wheeler registrations dropped to 8,771 and market share slipped to 3.94%. The company continues to face financial and technical concerns, despite plans to cut costs, expand dealer-led retail and ramp up cell production.",
+   "symbols": [
+    "OLAELEC"
+   ],
+   "category": "",
+   "sentiment": -0.7,
+   "impact": 2,
+   "catalyst": "other",
+   "reason": "Sales drop and falling market share drag down stock.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "4ada1e55807b57f7",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Reliance Industries shares remain volatile despite stock market rally | Down 15% in 2026 | What should investors do?",
+   "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-shares-remain-volatile-despite-stock-market-rally-down-15-in-2026-what-should-investors-do-11796621647955.html",
+   "published": "2026-12-07T11:42:16+05:30",
+   "summary": "RIL share price opened at ₹1,337.20 apiece on NSE today, as compared to previous close of ₹1,341.60 on Friday last week. The Mukesh Ambani-led stock touched an intraday high of ₹1,343.50 and intraday low of ₹1,319.30.",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "category": "",
+   "sentiment": -0.2,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Shares remain volatile amid broader market rally.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "5ff7b091f4c921c7",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Oyo parent seeks $2.5 billion market valuation in IPO, steep cut from earlier target",
+   "url": "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html",
+   "published": "2026-12-07T11:32:13+05:30",
+   "summary": "Oyo has reduced its proposed IPO size to ₹3,350 crore from ₹6,650 crore outlined in its updated draft red herring prospectus in June.",
+   "symbols": [],
+   "category": "",
+   "sentiment": -0.3,
+   "impact": 2,
+   "catalyst": "fund_raise",
+   "reason": "Oyo parent seeks lower market valuation and cuts IPO size.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "7d8ee1acc604560b",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?",
+   "url": "https://www.livemint.com/market/stock-market-news/hg-infra-shares-jump-12-after-emerging-as-l-1-bidder-for-m-p-project-stock-up-9-in-one-week-what-lies-ahead-11796616972117.html",
+   "published": "2026-12-07T10:17:44+05:30",
+   "summary": "H.G. Infra shares rose over 12% after the company emerged as the lowest bidder for a Madhya Pradesh power transmission project worth annual charges of ₹154.69 crore. The company also completed a ₹302.70 crore subsidiary stake sale. Q2 profit rose, while first-half revenue and profit declined.",
+   "symbols": [
+    "HGINFRA"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 3,
+   "catalyst": "order_win",
+   "reason": "Emerges as L-1 bidder for major transmission project and sells stake.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9e56f12d8bdddadc",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
+   "published": "2026-12-07T10:07:53+05:30",
+   "summary": "IT stocks on today: The Nifty IT index climbed nearly 3% to 34,033, supported by strong buying across IT stocks. Mid-cap IT company LTM led the gains, with its shares surging as much as 6.47% to ₹4,536.30.",
+   "symbols": [
+    "TECHM",
+    "TCS"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "buzz",
+   "reason": "Nifty IT index jumps 3% with strong sector buying.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "fece02cfbf585513",
+   "source": "rss",
+   "outlet": "Livemint",
+   "title": "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-spicejet-adani-ports-ioc-brainbees-iex-vodafone-idea-and-10-others-in-focus-on-7-dec-11796608354042.html",
+   "published": "2026-12-07T07:46:04+05:30",
+   "summary": "Sensex, Nifty are expected to open muted on Monday amid mixed global cues, after rising on Friday as banking stocks recovered from losses following the RBI’s rate hike. Key co updates include major investments and orders, while SpiceJet reported a sharply wider quarterly loss.&nbsp;",
+   "symbols": [
+    "ADANIPORTS",
+    "IOC"
+   ],
+   "category": "",
+   "sentiment": 0.1,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Featured on top stocks to watch list.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a7c56b31942d9469",
+   "source": "rss",
+   "outlet": "Business Today",
+   "title": "Who is Aarti Gill? Here’s everything to know about Shark Tank India 6's new shark",
+   "url": "https://www.businesstoday.in/latest/corporate/story/who-is-aarti-gill-heres-everything-to-know-about-shark-tank-india-6s-new-shark-571492-2026-12-06?utm_source=rssfeed",
+   "published": "2026-12-06T22:07:05+05:30",
+   "summary": "Shark Tank India Season 6’s new judge Aarti Gill went from facing 30 bank rejections while travelling on a Scooty to building OZiva, acquired by HUL for ₹1,088 crore.",
+   "symbols": [
+    "HINDUNILVR"
+   ],
+   "category": "",
+   "sentiment": 0.1,
+   "impact": 1,
+   "catalyst": "acquisition",
+   "reason": "Mention of OZiva acquisition by HUL.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "86439e98b0454d5e",
+   "source": "rss",
+   "outlet": "Business Today",
+   "title": "Adani Ports adds 17th domestic port, to acquire Karanja Terminal for Rs 682 crore",
+   "url": "https://www.businesstoday.in/latest/corporate/story/adani-ports-adds-17th-domestic-port-to-acquire-karanja-terminal-for-rs-682-crore-571484-2026-12-06?utm_source=rssfeed",
+   "published": "2026-12-06T14:11:19+05:30",
+   "summary": "Adani Ports plans to invest more than Rs 2,000 crore over the next 10 years to develop Karanja into a modern port facility and double its cargo handling capacity to 10 million metric tonnes",
+   "symbols": [
+    "ADANIPORTS"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "acquisition",
+   "reason": "Acquisition of Karanja Terminal expands domestic port footprint.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "fa4dc077b1c1ce39",
+   "source": "rss",
+   "outlet": "Business Today",
+   "title": "SpiceJet posts ₹697.65 crore Q4 loss as West Asia conflict and fuel costs hit operations",
+   "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-posts-rs697-65-crore-q4-loss-as-west-asia-conflict-and-fuel-costs-hit-operations-571483-2026-12-06?utm_source=rssfeed",
+   "published": "2026-12-06T13:59:20+05:30",
+   "summary": "To strengthen its balance sheet and restore capacity, SpiceJet's Board approved a proposal on November 18, 2026, to raise up to ₹5,500 crore through one or more permitted routes, subject to shareholder and regulatory approvals.",
+   "symbols": [],
+   "category": "",
+   "sentiment": -0.7,
+   "impact": 3,
+   "catalyst": "results",
+   "reason": "Massive quarterly net loss accompanied by huge fund-raising plans.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "b6d10926d63df717",
+   "source": "rss",
+   "outlet": "Business Today",
+   "title": "Quote of the Day by Mukesh Ambani: 'If you are clear about your goal, and you know how to use technology, then you will achieve your North Star'",
+   "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-mukesh-ambani-if-you-are-clear-about-your-goal-and-you-know-how-to-use-technology-then-you-will-achieve-your-north-star-571454-2026-12-06?utm_source=rssfeed",
+   "published": "2026-12-06T07:30:06+05:30",
+   "summary": "Under his leadership, RIL has grown into India’s largest private-sector conglomerate, with interests spanning energy, petrochemicals, retail and telecommunications.",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "General quote and leadership overview of RIL chairman.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "e16a34374baeb81d",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "The Legal Rearview: SC clears Adani's Dharavi project; NCLAT orders Rs 1,571-crore Jet Airways...",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPWUVZNGk1TXpaeUx3NDNybDIySXk3WmNrUWNhSHBHdFF2MW9jN0ZiREYwVVFMclZqUTBoa1JNVUVydnFWYU5lZlB6cE80WVRJekhQaHc1YUx0RjhfZmZva0dKRkFwOXVFVzNVLURvbEgydUJwSHlCaEZXb0swZzFmUDRxenEzMi1TeXJacnpoLWlOck9hdHFBXzEtaXhzNVJrVTh3alAwVGptNUlid2xUMFpkb2locEdsNlhjMWJxbjZ6cWF6ZmVzSTVBSDRhdGFoZmZVRHR5OXFMUWMwYUdoVUNTRjYyMnlUX2NsMjdEelktcHpYTzlmRDdCSG13X3FwUVBhRFFYRnRkcGc4dVBud2J3WlRHM2xSN1BOeHFHdzV5b0xVUU5wdNIBrgJBVV95cUxQM3RPT3NjaHdqVmdncUkzZTBpdXBjVDBmMWNEdVVwZmFHNUxncWRpVWNSV3hiZkJGdmRIZ1JKV3U0U25Lakt6U0kyTXVLV0hOaTUxRlItaDRLeUt6UkR3cDh4UnNSVEtHQ2RQUTFjZTI2WThZU3U2NHItRTRZZTRhRzJJNVdqamRuRmxLVTZNUnhkTlE5VDlUQUcySmk3OEk2M1lFdTdjQVlkRVRSSlJJZkxZYkZ1Wi1PUldyNGdCM1VkbzhZYUtqZWUtVXI5dGRhLWMzWnpzeDJnV0d5eUhtUXdRZkxWN0JUUU1CRERWTk42MTdNbVRhUEdPRmJSM0NqQTVyUGVlTmd5RDVQM0pfTlIwc1VJSE9FR1lUSjkwd1ZfSWZIQ0ZERnphSnY3UQ?oc=5",
+   "published": "2026-12-06T14:02:35+05:30",
+   "summary": "The Legal Rearview: SC clears Adani's Dharavi project; NCLAT orders Rs 1,571-crore Jet Airways... Moneycontrol.com",
+   "symbols": [
+    "ADANIENT"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "legal_regulatory",
+   "reason": "Supreme Court clears Adani's Dharavi redevelopment project.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "28a491b07e3a6278",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "ITC Share Price, ITC Stock Price, ITC Ltd. Stock Price, Share Price, Live BSE/NSE, ITC Ltd. Bids Offers. Buy/Sell ITC Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
+   "published": "2026-12-07T11:05:20+05:30",
+   "summary": "ITC Share Price, ITC Stock Price, ITC Ltd. Stock Price, Share Price, Live BSE/NSE, ITC Ltd. Bids Offers. Buy/Sell ITC Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes Moneycontrol.com",
+   "symbols": [
+    "ITC"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Stock market price tracking and quote page for ITC.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a19f16602239bb75",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Mazagon Dock Shipbuilders Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY09CTDJRekVIVW5lOXhXWEREZnNzVXFtMmhiNGVSRzRjc1RMZEQyV3ZxWGxNaFIzb0x1eFVac2FIWHFhczZrUTd1cDc2ZzFUbW56LXZRSm91cktCc2ZWaElSSFdSTWFpdE5iUUI4aGM0UUNRTl82MVlWMGtuNUpIU1FsdXBOYWtvT2pEVGdJekFnTDNjTVhUd1lB?oc=5",
+   "published": "2026-12-06T13:18:28+05:30",
+   "summary": "Mazagon Dock Shipbuilders Ltd. Moneycontrol.com",
+   "symbols": [
+    "MAZDOCK"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Stock price and company overview page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "bda64ad193b39b41",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "PNB Share Price, PNB Stock Price, Punjab National Bank Ltd. Stock Price, Share Price, Live BSE/NSE, Punjab National Bank Ltd. Bids Offers. Buy/Sell Punjab National Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzBBNllwRC1aeUI3ZkRoSS1KTlA2Y3hnTVYyREpSOVQ4ZmJ6dE9ra2tLMVpabmc2YmdzZzRwUWVIVGEyenMtM0JsU2VzM2hYQjVrZVVqRWpfYXAtMWxKcXdSU21oZ3RDSnpQVzJ2MFRScDY5UUhJX095N3lYa2hIVzNzMm4wQnpRZ0hUSG9xR1l2U0hFVklYbXUtOA?oc=5",
+   "published": "2026-12-07T07:36:11+05:30",
+   "summary": "PNB Share Price, PNB Stock Price, Punjab National Bank Ltd. Stock Price, Share Price, Live BSE/NSE, Punjab National Bank Ltd. Bids Offers. Buy/Sell Punjab National Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes Moneycontrol.com",
+   "symbols": [
+    "PNB"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Stock market price tracking and quote page for PNB.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "5e9b2f8ca7c38ae1",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Rail Vikas Nigam Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWC1jREVJdnV6aFRZSDFwWjVaUFJ6N0hRVy0wc3BzcnFhTWU4RzZwRXdqWXB2UXVMV25STC1XNGlib1duVjVSbHdDTFVMZ0NaWHhHdTg0b0h5VUNmOUUwZXFoSEtITVNFRFdLZFFaOGxqRS1WZkgyZ2EyeFZRcS16M2llNU9fUHFyRE8w?oc=5",
+   "published": "2026-12-07T00:12:49+05:30",
+   "summary": "Rail Vikas Nigam Ltd. Moneycontrol.com",
+   "symbols": [
+    "RVNL"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile and stock information directory page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "17f9ca774450b848",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Dev Information Technology Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV05yTXd1QzdHR1phSlZudmpkTnU4bzRKUmd5TDNmMzY5c2xVSE9CUGhwRW45WTI4VktlTTg2ZTJfcTgtb2RsbEh4blRPZ2hzZjJWZmdTRzltZk9ISERkR1FSVFpzTUQ1dWkyT00zS1NwdldsZW52azllUGJiclNrbGhsMVZ3YUh1OTV0MWlHa2k3TEhTMjhfNVRjaGpOTGE3MFE?oc=5",
+   "published": "2026-12-06T10:23:29+05:30",
+   "summary": "Dev Information Technology Ltd. Moneycontrol.com",
+   "symbols": [
+    "DEVIT"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile and stock information directory page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "12e9a3cd640c11d9",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "LIC India Share Price, LIC India Stock Price, Life Insurance Corporation of India Ltd. Stock Price, Share Price, Live BSE/NSE, Life Insurance Corporation of India Ltd. Bids Offers. Buy/Sell Life Insurance Corporation of India Ltd. news & tips, & F&O Quotes, NSE/",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1NCWVFsdXJHRUZacFpUZ3FjRWlscXFTdmdUVXdvVkVIa01YYk02NGFIbFJINGdzbW12NHhDMGdNdm5ueXl4cWxmUXBpWFoyXzdyeW44bWNOWWZjVHdEanBqNk9GZUpNRzV3THVzeGR0d2x3VnEtS2tob3FWQUpoaUNxM1k5TXdOQ2kzZDluMmlPS2FNdlg4eFotOXQycE5GWUswZ0JWbWIzejQ?oc=5",
+   "published": "2026-12-07T11:46:11+05:30",
+   "summary": "LIC India Share Price, LIC India Stock Price, Life Insurance Corporation of India Ltd. Stock Price, Share Price, Live BSE/NSE, Life Insurance Corporation of India Ltd. Bids Offers. Buy/Sell Life Insurance Corporation of India Ltd. news & tips, & F&O Quotes, NSE/ Moneycontrol.com",
+   "symbols": [
+    "LICI"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Stock market price tracking and quote page for LIC.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "dd072146cf93b57f",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Vascon Engineers Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0hmOEJBeFB3aGxBallxVDFvRF9WaHN0UEl3d0l2T3J6eWpjWWd6UDQ1MkhqbGl6WTA3ZU42a2loemlKbHB2YlV0OTcyXzNucVNYdHRMeGRYUGtaNVN4cVRNNHlUV3pPS1pGNlUxb3hZY0YwNGZfZ1hJZm5RZ3VJMXlidW1EYi0yUFE4SXlob0ZRMGlYQXB6Mm5ZTnY?oc=5",
+   "published": "2026-12-07T04:59:54+05:30",
+   "summary": "Vascon Engineers Ltd. Moneycontrol.com",
+   "symbols": [
+    "VASCONEQ"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile and stock information directory page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c05d53b8e40c3b9a",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "TITAGARH Share Price, TITAGARH Stock Price, TITAGARH RAIL SYSTEMS Ltd. Stock Price, Share Price, Live BSE/NSE, TITAGARH RAIL SYSTEMS Ltd. Bids Offers. Buy/Sell TITAGARH RAIL SYSTEMS Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast Ne",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDhQQjdtQWw5UFlpeldMaFJuLVJncHJ2V1otLUVSSEVoRHJwemx6RkE4QVpyaGg4YTZRUzQ0TG1JdWt2c1VzLXpCUk5KeWx5RGZIa3F3Nmp2eW9wdDdzZTF2d0wzTFBJUlZCckU0T1dNbW5KMkpodG1qMlp5T2NoeHZTQWctR1luOVdOd1ZFbGJSdVJnUmlaZnMzVnhjVzg?oc=5",
+   "published": "2026-12-07T05:39:30+05:30",
+   "summary": "TITAGARH Share Price, TITAGARH Stock Price, TITAGARH RAIL SYSTEMS Ltd. Stock Price, Share Price, Live BSE/NSE, TITAGARH RAIL SYSTEMS Ltd. Bids Offers. Buy/Sell TITAGARH RAIL SYSTEMS Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast Ne Moneycontrol.com",
+   "symbols": [
+    "TITAGARH"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Stock market price tracking and quote page for Titagarh.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "7c02d982b6f7e537",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Shakti Pumps Share Price, Shakti Pumps Stock Price, Shakti Pumps (India) Ltd. Stock Price, Share Price, Live BSE/NSE, Shakti Pumps (India) Ltd. Bids Offers. Buy/Sell Shakti Pumps (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzYwWmY2MHR1R3JWNDFZWURnUHFnTlE0SDVOcC1wWjVRdjRLb2dEcndXNjQySWNQbXdLcWlqYVFEaFBlZDFnQ0VRWE50SzBncjh5LWhqVS1MZWpCVGV4QVdiWC03Mjh1YU5QczY4NVZicVh3X1JrQUVMY3hxRVRQWUtfaWxsUQ?oc=5",
+   "published": "2026-12-07T06:22:41+05:30",
+   "summary": "Shakti Pumps Share Price, Shakti Pumps Stock Price, Shakti Pumps (India) Ltd. Stock Price, Share Price, Live BSE/NSE, Shakti Pumps (India) Ltd. Bids Offers. Buy/Sell Shakti Pumps (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu Moneycontrol.com",
+   "symbols": [
+    "SHAKTIPUMP"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Stock market price tracking and quote page for Shakti Pumps.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "324372e78fc7cd59",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Apollo Micro Systems Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2lXSFJnYXVEOFltV2EtSTdKNTZUWUVQUDIybmE3bVNHQTA1Z1Qwdi1ua3gyUGtYNjRXaUVuWTJMdmRsa2hQT1NoUFktZm5EbTdYeWkxbEszTldxMjRXenYzbGhOLXZiMmIxaUtsbTI0QmF3X3JsTHZ3RldFQURBeHlzQVowM05FSi1yMzNxdFFlVlBR?oc=5",
+   "published": "2026-12-07T11:05:02+05:30",
+   "summary": "Apollo Micro Systems Ltd. Moneycontrol.com",
+   "symbols": [
+    "APOLLO"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile and stock information directory page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "7bd4b91c8c2b247c",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Vedanta Oil and Gas Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+   "published": "2026-12-07T11:37:07+05:30",
+   "summary": "Vedanta Oil and Gas Ltd. Moneycontrol.com",
+   "symbols": [
+    "VEDL"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile page for Vedanta Oil and Gas.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "1cb55d2f4e7faf20",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Inox Wind Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzVrVDFqQTBCaVBCdGdsN0o1dmVfQThXdjJqZkZoZTdHWjdqZC1fNk9mZm84d2ZsX0ZEXzg4SURQVHlzNUxWLUVycEhZTDdqMHVwRDNHTTJXZlpYTWRERWpZQ2QtdHVPZzlfZ1BLdkQwZmExWlkwbXNmZmVyd1ZjSHpSZTNIR01YeHJpSTBhT2FNZG96LWc?oc=5",
+   "published": "2026-12-07T12:05:03+05:30",
+   "summary": "Inox Wind Ltd. Moneycontrol.com",
+   "symbols": [
+    "INOXWIND"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile and stock information directory page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "8d9217f25cd035a2",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Skipper Ltd.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vRllwT1Y3ZzE4YmRJVFVtMUgyVnV0YTJkOGRkM3dqY2tRZlVsMmFKTFVkcXNUZjNLRmRBN21HeFZUa1hXeU5BeFdVNG80VjdRQkQ5YkpiZFFJeTdNTEVKN1NzbmZ2ZXBjM3dRMzZnQnBhT2dxWkJrLXBLbm9KajQ?oc=5",
+   "published": "2026-12-07T07:46:25+05:30",
+   "summary": "Skipper Ltd. Moneycontrol.com",
+   "symbols": [
+    "SKIPPER"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "buzz",
+   "reason": "Company profile and stock information directory page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "6f412432df874bcd",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "SIGMA ADVANCED Share Price, SIGMA ADVANCED Stock Price, SIGMA ADVANCED SYSTEMS Ltd. Stock Price, Share Price, Live BSE/NSE, SIGMA ADVANCED SYSTEMS Ltd. Bids Offers. Buy/Sell SIGMA ADVANCED SYSTEMS Ltd. news & tips, & F&O Q",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTVkM0tWR1ZFVk8tY3dqWXE2RVJsc2V1MjdWYk1CTVlMRWl5d1NkZ090bFRZNG90YTZsYTNiRHVXay1WQ21SMkZtUHVCaGZsRTV6Nlc1elpfWXA1dm5OYmNTcmZkS0dlTUFJYmtBb1pmSEJ6bHNYRjdJVlZuRE9BT3BNRTdndHdwM0tNMGJLd2VyVkFMYmdR?oc=5",
+   "published": "2026-12-07T12:33:09+05:30",
+   "summary": "SIGMA ADVANCED Share Price, SIGMA ADVANCED Stock Price, SIGMA ADVANCED SYSTEMS Ltd. Stock Price, Share Price, Live BSE/NSE, SIGMA ADVANCED SYSTEMS Ltd. Bids Offers. Buy/Sell SIGMA ADVANCED SYSTEMS Ltd. news & tips, & F&O Q Moneycontrol.com",
+   "symbols": [
+    "SIGMA"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Routine stock price mention and listing details.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a964e0af12817827",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Netweb Share Price, Netweb Stock Price, Netweb Technologies India Ltd. Stock Price, Share Price, Live BSE/NSE, Netweb Technologies India Ltd. Bids Offers. Buy/Sell Netweb Technologies India Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTM4VkFWNm1Ea0FGWEJaLURqSkJUM3ZDNmJlMUpVNEc4d2NVdUU0YTc0VUwyR1JhOVNYME9TNi1KQ0JLZ0xiRS1zVjYyOHpPdW83a2tIbjk2akdSS3JwWFhuZkdtNS1RNWc4UWxVOEpOTDIwTk84OXpEUjdNNWtrVWFHdDZXTUdCam04Z28tcjJzY3lYbTNwU1BvVzF1MEVNX0Ew?oc=5",
+   "published": "2026-12-07T10:57:00+05:30",
+   "summary": "Netweb Share Price, Netweb Stock Price, Netweb Technologies India Ltd. Stock Price, Share Price, Live BSE/NSE, Netweb Technologies India Ltd. Bids Offers. Buy/Sell Netweb Technologies India Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Moneycontrol.com",
+   "symbols": [
+    "NETWEB"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "General market quote and stock information page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "c6842b910d2a9232",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Waaree Energies Share Price, Waaree Energies Stock Price, Waaree Energies Ltd. Stock Price, Share Price, Live BSE/NSE, Waaree Energies Ltd. Bids Offers. Buy/Sell Waaree Energies Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quot",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVU9hNXlvRnFtYnJTbXZaSnZjakxycGNlempLbGZVSTFSY0hQQzR0bURzNVBHM3Y0NzlQS2tMbnVkTC1BOWMyUzVtdkd5N1JoVHJKN09hQXl5dDQyaHpuMGQ5T3FYajlRTUdscXJ5RTNNZlh3WlVnUllMOXpseVlHVjI3clVGRU9ZdXZXSFZtVW9WWTdN?oc=5",
+   "published": "2026-12-07T05:37:38+05:30",
+   "summary": "Waaree Energies Share Price, Waaree Energies Stock Price, Waaree Energies Ltd. Stock Price, Share Price, Live BSE/NSE, Waaree Energies Ltd. Bids Offers. Buy/Sell Waaree Energies Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quot Moneycontrol.com",
+   "symbols": [
+    "WAAREEENER"
+   ],
+   "category": "",
+   "sentiment": 0.0,
+   "impact": 0,
+   "catalyst": "other",
+   "reason": "Standard stock quote and market data page.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "aada713e45d0fdc1",
+   "source": "google_news",
+   "outlet": "Business Standard",
+   "title": "H.G. Infra shares jump over 12% on REC transmission project win",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXRsTF9SLTQ5NEduOUo5aEdEbzlBQy10ZzdNRnk1NVFfNDNWWGRmSHlwUG1NUDB4MWNuNHdXYWZWM21FdGgyVUFYbkxhd1ZyNmhjN1VlWUtrM3dZY0lSNl9PazNhS241VmJ1QkpCTHhUVTZMWmk2WDhESVAwZnhMRUgyQTk3YWxWcWFyTU5TLVV0ejdiOVZvX3phcERfM0ppMlZUNG12SGtxS2V2Sy1FTHc5dnhDZE5CTjZtWjlCeElaNV9Ic1A00gHMAUFVX3lxTE1HOTBRM1JkSTd0WlRYNVhMc1JjanpLRGZVT0l2OGdGSE9NWjlOT09YRmdjZ28xNXVvUV9TV3JudmJWRWxjNGpKZ0VJOWttcXlZcC1aLUJEZ29aU2NtSUZpYTh5bDBaV0dKZmJsdEZVM2RTVXpCRTY0X3JhNExSWm0yTXVsdmlPenJOaWRwYWJDTmx5Z0dYTEhmU3U0OWJDbE4tNzlrQkZPQzhTOUxtUk8wS1lwY2dDMHZSSFk0cEc2aV9PT245MXFoMnBVTw?oc=5",
+   "published": "2026-12-07T10:03:53+05:30",
+   "summary": "H.G. Infra shares jump over 12% on REC transmission project win Business Standard",
+   "symbols": [
+    "HGINFRA"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 3,
+   "catalyst": "order_win",
+   "reason": "Secured a major transmission project win from REC.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f0733e45c3742108",
+   "source": "google_news",
+   "outlet": "HDFC Sky",
+   "title": "Apollo Micro Wins ₹439.77 Cr Orders; Shares Rise 0.55%",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtUzRrcllRUzFZMUdnMmF0SUNXdUVmcjJYalNDbllwb2gtMm5TRTZCdGtlbGlGaDZMTURjMmJzd2JBQUtpUHhRZmxwNFgyb21ZQmt0ZlZVNlhmUi1kdWNHN1o2c0lOaG4tTVRNaVN0ZWhQZHRWSGpUdHZB?oc=5",
+   "published": "2026-12-07T10:18:09+05:30",
+   "summary": "Apollo Micro Wins ₹439.77 Cr Orders; Shares Rise 0.55% HDFC Sky",
+   "symbols": [
+    "APOLLO"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "order_win",
+   "reason": "Bagged large orders worth nearly 440 crores.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "16bd8b7a7eeae802",
+   "source": "google_news",
+   "outlet": "Kalkine India",
+   "title": "Apollo Micro Systems (NSE:APOLLO): What Drove the Rs 4,397.69 Mn Order Win?",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUJPWFJJRkdpUC1US3BPeUQ5T2lqbGg3ZmRCakZMbFJDTnRhVFJIVURaTnhHblNuWEY3ZzEwUi1DZVUtTktnMUVIQS1mMC0tcktURExSXzlDaTBLUjlNTkVYY2tyeFQzeEtMelhuT1JVRTN0emtYQjdxRVlWelJNV1JiRnBtUWROZGFOZlMwcFZkd3dIMFJJYzVHUXgtck44dV9RZlBncW0xbW50Ri1MeWxUS2p5VTQ?oc=5",
+   "published": "2026-12-07T08:56:00+05:30",
+   "summary": "Apollo Micro Systems (NSE:APOLLO): What Drove the Rs 4,397.69 Mn Order Win? Kalkine India",
+   "symbols": [
+    "APOLLO"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "order_win",
+   "reason": "Analysis highlighting recent significant order win.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f713c743ae72644f",
+   "source": "google_news",
+   "outlet": "KLSE Screener",
+   "title": "WCT rises in early trade after securing RM388.4 mil PLUS contract",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOG5GY080d3hLMFE2a2JyelNXdFFvUkxEWXV2WW1RVXVfd3VSQkQzcE05bXdCb3Z1aGN5ZWkycDFlcHRoX3BNeEVYT2VXX3c3ODBKVWJTT3NGRHlyOUhGQnpSYjd6YVFKNWpnSnk1RklhU2JkcXNRTEYxSk1yaXUzaDJZSW1FOHdmNnBvNnc0MFZ6MWZ3d2ZLaWIxeU9LZFVidGxFS3BKLVNuQzJEcm1IbkxVSkg0Zw?oc=5",
+   "published": "2026-12-07T07:35:23+05:30",
+   "summary": "WCT rises in early trade after securing RM388.4 mil PLUS contract KLSE Screener",
+   "symbols": [],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "order_win",
+   "reason": "Secured large PLUS contract boosting early trade.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "32c889e24d8454f0",
+   "source": "google_news",
+   "outlet": "Business Standard",
+   "title": "Bosch hits new high, jumps 5%; stock up 99% from 52-week low",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeV9VdDV6eHV4eW15MmNGTFBiT3NPV1FfQVZrR1REeUxTU181aVEyVGk5Z2xfcHRPak8zY1dMYVdQWm1NZ0J2ZlhHa3NvVEc2RFBIMDktQUNBVXdXanUwdnlhaEtVUW1uSVllSHVpWVE3QjZ2ZThEY1I5Ym11TmgtaGstS3NmeTVnYWNDT09nZ29HNEFiaTRlZkkzclVRZGZCVnhsSVpXaWdsNWQtV3VnZWtBOF90VV9QZktMV1VIUl_SAcYBQVVfeXFMTnBvSDdpSHQ4NS1sOHp5V1kzYzkzWU5mUFhta2xYRFljYk9aMmVQLVdleEtqSFpOeS1pUElqaHpjVU01UVZtcU5zN2ZHZjVma3pjcXpyTzYzS2RBdUpMRXpXY1l2MnRoZlhZRGlnS0h6ejJnUXhWejRYZjR4bkFTaTRqamRIeTAzQV9jdWhndHJNdHljcWlSbWdtcF90WVkzdENwWkhzY1lCQnFDR0JjRTV0WVBONVhPZzRNRjRqSHJyWjM1Z2NR?oc=5",
+   "published": "2026-12-07T11:53:02+05:30",
+   "summary": "Bosch hits new high, jumps 5%; stock up 99% from 52-week low Business Standard",
+   "symbols": [
+    "BOSCHLTD"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 2,
+   "catalyst": "other",
+   "reason": "Stock hits new high, rallying significantly.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "39f77d7141ec061b",
+   "source": "google_news",
+   "outlet": "Upstox",
+   "title": "ONGC shares jump 2% as board appoints Sunil Kumar as Chairman for 3 years; key details to know",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQWVYLTFiWDhrV3kyY01faFcwbTdrWlgtYXViZjhjWDFhSVBVeTBSS3RYZjhpaWNmb1hZV0ZWbFI2a2d6RnhBd1N3c21kd0RHM25kNmYzLXZOMmh3VmVNbnRQSFVwSjRuZkRSclRpMGxrZ3BxUEozQTA0Q2J0bkx0MDNIcXBzZkhNckNNYnplcnFnY182Y21CZkNHTWdMTHJONXRlNzBHbXB1d3JnM2V1dUJOTGFjWkVGQkVKQkRUT3FIbHViX3A0enA5S3A3bUNkR2VRTmx6VEhpU1ZxUHNodkVYT1hLQQ?oc=5",
+   "published": "2026-12-07T11:40:01+05:30",
+   "summary": "ONGC shares jump 2% as board appoints Sunil Kumar as Chairman for 3 years; key details to know Upstox",
+   "symbols": [
+    "ONGC"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "management",
+   "reason": "Board appoints Sunil Kumar as Chairman for three years.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "0e23dacd276869c7",
+   "source": "google_news",
+   "outlet": "scanx.trade",
+   "title": "Stocks to Watch Today, December 7, 2026: Galaxy Surfactants, Zydus Life Science, Oswal Pumps, RACL Geartech and Indian Oil Corporation",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMnBzZFdLdkhGNlVLQWRiTWJtZy1ZalhodVFCdm5pMncwVHhUVWNROEFBczJ6bEZCQkZlVEhPeHAycUpsX1V1ZWQ3RmtBbkVuRTBlQlU1Y2gzQ2o1TGdOUDFLM1REOHE4Vlg5SGk3cmwyTTgtakNSQ1BjdUpENjFraGZTTEcxOUdxTEozWEEyRFVPWGNkVmZURnpXc3dWM2NpVDhtRlBXVXJ3MVpQam95VHdVYW5NYlQ0SFBZ?oc=5",
+   "published": "2026-12-07T07:12:40+05:30",
+   "summary": "Stocks to Watch Today, December 7, 2026: Galaxy Surfactants, Zydus Life Science, Oswal Pumps, RACL Geartech and Indian Oil Corporation scanx.trade",
+   "symbols": [
+    "GALAXYSURF",
+    "ZYDUSLIFE",
+    "IOC"
+   ],
+   "category": "",
+   "sentiment": 0.5,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Featured in stocks to watch list for the day.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "65fcd7bf076fec31",
+   "source": "google_news",
+   "outlet": "Business Standard",
+   "title": "Nifty IT index jumps 3%, hits over 9-mth high; LTM, Coforge rally up to 5%",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQUpQMTNYV2FNcWZMUlpvNXNYMmxIeEhKVngwb0UxVlFHc3NuZEJmSkhFWmRKbm5VVkJzWmhNZUNoYkEtcEtOc0dvN3dnd3BPVWs3RXQ0SXdCd05CSFhPamR6bW9Vd0ZBb3h0T0F6RGQ1RGgyb3BXd0FzdS1Dc3F0Q0ZGRDhoUTJlUjAxTHVmdW80MFh6TXBvUHg1TXM0UFB4WTc1ZVA2WFFFZ2dtZTRiZGxWcWJqZGRuQm5IUFZQR0Q4bWRNajgxajQxMDRGal9Pekx0XzJSNTRWd9IB2gFBVV95cUxNQUpQMTNYV2FNcWZMUlpvNXNYMmxIeEhKVngwb0UxVlFHc3NuZEJmSkhFWmRKbm5VVkJzWmhNZUNoYkEtcEtOc0dvN3dnd3BPVWs3RXQ0SXdCd05CSFhPamR6bW9Vd0ZBb3h0T0F6RGQ1RGgyb3BXd0FzdS1Dc3F0Q0ZGRDhoUTJlUjAxTHVmdW80MFh6TXBvUHg1TXM0UFB4WTc1ZVA2WFFFZ2dtZTRiZGxWcWJqZGRuQm5IUFZQR0Q4bWRNajgxajQxMDRGal9Pekx0XzJSNTRWdw?oc=5",
+   "published": "2026-12-07T10:12:07+05:30",
+   "summary": "Nifty IT index jumps 3%, hits over 9-mth high; LTM, Coforge rally up to 5% Business Standard",
+   "symbols": [
+    "COFORGE"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "macro",
+   "reason": "Nifty IT index rallies, lifting major IT stocks.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a0ed7f08fbfa4bdc",
+   "source": "google_news",
+   "outlet": "scanx.trade",
+   "title": "SailPoint Q3FY27 results: Shares jump 17.7% on AWS deal, upgrades",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUU5YW9aam1YdmpiOXk1MExEbVFtRDdXM3I1WjE3VkJTT3c4V0Q4aWNmdEt1T2EwaUs0MkV5WkdJbmhMQkdwdjRiNkJVdVAxb0lpWDRHY0hjeXpRTlhyMzMxMnhzbTA3bTVDb2JleURXSGl0cTRhRzJSamFsblMtUU43YU1LLWpoMHFYWXNpOC1WRjJnUmNQZDhHRDVTNGV2QUl5WW1DbGlzT1gzelF2ZExWb3E4cHNI?oc=5",
+   "published": "2026-12-06T17:27:27+05:30",
+   "summary": "SailPoint Q3FY27 results: Shares jump 17.7% on AWS deal, upgrades scanx.trade",
+   "symbols": [],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 3,
+   "catalyst": "results",
+   "reason": "Strong Q3 results, AWS partnership, and analyst upgrades.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "9748cdbb06a24a9e",
+   "source": "google_news",
+   "outlet": "ET Now",
+   "title": "HG Infra shares rally 13% on NSE after bagging this order – Check details",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVmpULW1WQmczanNJbUNMZ19qblUxRm5TZEdyaktJQWNfQ2VrbFNLakNucEZiUnNOZkloOXV0Tm90b3FtM1dwclEyZGlOM0tTcURYTVdWSVAzZ2JQbEh1RUlzYTFxWWptSThLVlJnN0FJNkNxeFB2X29PT09xcWdWWVkyeVdNY2JpTlVhTGJuN1hLZExOTF9WVkdJM2dXTnlESzFZbHczZjR1SEVWMmd6QVFfNHVheHpjeGxHM01xONIBxAFBVV95cUxPWjBrLWVvYUpSWTctRWdWMU93YW9SdG45eS11Yk53U3dRcG96YUxSZ1V6cWFGQzlHYTg2SEhsemljell1OWUza2poWlcxdThVSFk5QUdRT1g3amlaUDQ5WV9oZU1lTmpKVklxemU3bnBId0NpVUFoeVNJOEIzN0N0RzNIV3RfRGhmZXpkQ2RNTnVqT1ZreXZyTmJzWXoxVlkxTlZxUTZuaW02RUN6U2dDTE92akpuaGhyQ1djem1DdFFfNEhx?oc=5",
+   "published": "2026-12-07T10:17:49+05:30",
+   "summary": "HG Infra shares rally 13% on NSE after bagging this order – Check details ET Now",
+   "symbols": [
+    "HGINFRA"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 3,
+   "catalyst": "order_win",
+   "reason": "Rallies after bagging a major infrastructure order.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f3d07c5175e73ea0",
+   "source": "google_news",
+   "outlet": "TradingView",
+   "title": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdFVzQWVHRG9GMnRGbVdJWWw1OWRlcXR2SE5YWTZsdDdLbWk1Q2haSkxldXNJN3VFbGlUaGhmVWlJMlNfVlB2QVhzSnpOaVM0VThoRlVNTDI5QlZBazBTM0NpaGo3Q1hRNEdtMlRCTjBER2JqQ3pBMGFWNWsybTVtaW8wVEtwcW1pTEgwZDZ2RE14SDRXaEctUGJ1a19oSTVSckpneHY4cWp5UTJXNVp2c0VYUG8tTmhDQzJWbFB4TzctNGpJdUtGSm1VZjB0R2dwOFlaWkpPb1liMkFyX1dEQ3ZrcU5mREtkVDVwNVFrN1FUemE4T0djSG5Sbw?oc=5",
+   "published": "2026-12-07T11:56:00+05:30",
+   "summary": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail weakness TradingView",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Goldman Sachs projects significant rally driven by O2C and Jio.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f93c53e8f4fba76e",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Nomura sees private capex revival in 2027, picks HAL, BEL and GE Vernova T&D; raises HAL target price...",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONlZhaHA3QkREMXBqMjRBdTR1bWh4dTZkRGhVZGxuTjM1dExrQWpQQm85ZzVaX0VteWVBS3pfM2VNcmZ5WHdwQTFzVmZWME1QdUoxNGJ3RHFfckFQOUdFREQyU3h2UnNDbjJaR0hPU19leVc4MHF4RXhKQnVKWm1PUFVmamQzeW50R2Y1ai1zLVJaR2d5dGxBTVJTN2IyWVd2d0FBVmNoNnFoaGdjZVA0MTNPb01uM2g3eTV2VjVrTnJab29zTnlyQ1p4Zm9jcklFMmhBRnRRQm1RUjR2cER4TWluVGJaM2VMRmc5VXdGZENCR1Y0OUpmeWtOcVI1dXB6bEU3cNIBigJBVV95cUxPdmd6RU55UVZXVFBBMkJHTzdFR3Q5VWdMMHJtejBRcDV1MGttRzhLaEg0UkJ6bkpsZ2FGaXdWaE9ad09SaUk0dy01Xy1VYjR1b2x1QjFSc3NicVBibzhpQUNnU0ZvNDRrVHpkU1Bwd3JxVTFtQl9hS1dGN1hsMExQZjFETTJ3SndMYVdQbzI0dm1seDE1bXBVWlhxWm1BWEU1LWNfYlhiMkMydEpkRU1mZ0Nia0FwZjJueDRZRjV3UWVJVDZFVm0wb3VCMnlFb2s2ME0tbjZhaEVZdWNGNGc1ZnQ4djEzOXM1YW0zTHhuYkZubVZ6Z3htdWFZOGo0SFpUM0xWVU5GQzVhQQ?oc=5",
+   "published": "2026-12-07T10:03:17+05:30",
+   "summary": "Nomura sees private capex revival in 2027, picks HAL, BEL and GE Vernova T&D; raises HAL target price... Moneycontrol.com",
+   "symbols": [
+    "HAL",
+    "BEL"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Nomura bullish on capital goods, raises HAL target price.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "db7c14ae0f438b3a",
+   "source": "google_news",
+   "outlet": "شبكة تواصل الإخبارية",
+   "title": "GAIL India Target Price Raised By ICICI Securities On Valuation Comfort; Check Potential Upside",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hOVNFVi0zQlpWQTh3akczbW5mNWtUYzdLb29SV3JOUU1DUzBaUmNWT1lqb0d5YkdBOTFPYS1LWHQ4T3AtRmI0THZRNG1EU3U2cHlj?oc=5",
+   "published": "2026-12-07T11:14:53+05:30",
+   "summary": "GAIL India Target Price Raised By ICICI Securities On Valuation Comfort; Check Potential Upside شبكة تواصل الإخبارية",
+   "symbols": [
+    "GAIL"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Target price raised by ICICI Securities on valuation comfort.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "b62b6b39398897a4",
+   "source": "google_news",
+   "outlet": "TradingView",
+   "title": "Weekly Recap: Axis Bank targets reaffirmed and GDR price target raised",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVE5ocERFdHpPV3A1WGhBUXJPYVhpZFN0UFFLWlJReWRSZ1BOOUVDZmNfQkczWXduWTlLNFVYb0pkT2RnZTFCSGczczVMdl9CMGtONjkzNVFCNDNIQ0lpVlZNWFJYamJ1ZGlhSGNkVmFQeDJJZW1mNW1UQl9qbnluR3hWcXIycW1CeWlSYkpiTy1XS1liQVlIcW84cUxuT2pYSFppdFhVVjA1X3VHZXhMVkdhVGs2YWxkTzlmWHB4dmZlTEVaX0RWT01mNA?oc=5",
+   "published": "2026-12-07T06:30:00+05:30",
+   "summary": "Weekly Recap: Axis Bank targets reaffirmed and GDR price target raised TradingView",
+   "symbols": [
+    "AXISBANK"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 1,
+   "catalyst": "upgrade",
+   "reason": "Targets reaffirmed and GDR price target raised.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "a78a1c7a58e5dd40",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target...",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVXZoZ3ZCa05RbVRQalhidmtjLWx5UXZ0LUR0MFhyUkFWRFJfaE82UzdUM2xVMW5HVmJ3Q0prUlpBMFlydnczUzktRFVGbUJFLWZZMGl0aGxCLWNPXzFHTndlTERkMVU4TS1rU2s5dFpYLWNJSjcyMFpfZ0ZiSUtiYmJNaHhNQmsweXBKRWpZanlPc0plMzBQMmRkZTl2Z1c4cklCdGFEWVhyRW04T21jeEthWUFycnJnOUMzLVN4b1dmUjlWV2ItdzZTWWVHUDJvalotYkNVLVBtelMwQUNFcEtPQ1FEa3kwZHVMMnFTcUNodG9YcER2MtIB_gFBVV95cUxOaHQ4aWRtV0RZUEV0MVVaRlduajA5by1CS1RMdFZ3Y3hRZGtDX2VOTnc4NEtTLUh3X2dsYWF3cXl0UzNGME85OEdFc3h1NVVzenJwN3RHZHZxb0t0UUw1a1p6SUF6d2RQRXFmYmpsNUNVUnRYcEFXVDJlSXprRC1zZ1Q5S3ljdXd0UG9RcnNxNXAtMlpUZFcyeDg0WFdIMmZfTFI4ajBybFhxcENJR3h6dlJzLTF2cjVpY3ptT2YxenU2Rmg3SHc2UGRnVzUwZGZFaHhULXV4UU42YjllR2RnUXNmYUJJZFVzWWRheUs1emJaTXRHak1GMFVMdmpzUQ?oc=5",
+   "published": "2026-12-07T09:48:09+05:30",
+   "summary": "EVs to drive up to 60% of incremental sales by FY28, Nomura bullish on M&M, Ather; raises 3 target... Moneycontrol.com",
+   "symbols": [
+    "M&M"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Nomura is bullish on EV growth and raises targets.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "fa59cc1cbeef7356",
+   "source": "google_news",
+   "outlet": "شبكة تواصل الإخبارية",
+   "title": "Defence Stocks To Buy: Nomura Picks HAL, BEL And GE Vernova T&D | Here’s Why",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YVXJoNlRwRzdINllvRHl0X1lvZTFxZ3JDYnFFXzBsNER0OFg0NGtvYktsRzFWRUpQbjVSNjV3aVJIX19SUGV1Mm94QnF3MHdLbm1N?oc=5",
+   "published": "2026-12-07T09:58:54+05:30",
+   "summary": "Defence Stocks To Buy: Nomura Picks HAL, BEL And GE Vernova T&D | Here’s Why شبكة تواصل الإخبارية",
+   "symbols": [
+    "HAL",
+    "BEL"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Nomura picks defense stocks highlighting strong growth.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "edd8e62f67424d19",
+   "source": "google_news",
+   "outlet": "CNBC TV18",
+   "title": "Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLUdrQnd0Y3NhTVM3TmcxWldRc3hmbUhRWkVoTjhpNEV2cEE5d0JFLVBoYkpweVFNWUdxZFNyRHlNOGI4VmhhVzdzQWJBOUZVREs2RG9uUklMZ2VOOWRKZUE5c2VPVkFMaXBVa2JJQTkwY3hCbTVnUTJDQkVHR2Z3N0VLdjNEMjlIOU5ZQ0hiaDlHVWdlUU1wcnhDSlAtXzEyblM4TzRneDU5eldPaW1IM1RxMDZZbTFOczVYSkdVQVVrcUlzVHVGTzcyckctUdIB0wFBVV95cUxNSTMzcGh4ckJkNmRWVmFYSVljal9vaE5kWkxTaEt3c3FhckZDa0RWRmRGelFTZFJtSW5RQm5maWUtaDNYTS1iRkhrY1hDR082dEg3OHNxSnBZOXdMZ3JwSHYwUmdHaEswSTgzVGdDaVRabDBJd014UURGU2FQRDVlLXNuZ0JFaFo2dVkyZm5ES0pXV1EzZU11aFdVU1hsUl9UZmdZdXZhX3V5OXdIVVF4UWU0ZGJpUFhDaGJubjU1MlM3NGpOT0xqWVJmSEJBS2dQWk80?oc=5",
+   "published": "2026-12-07T08:31:27+05:30",
+   "summary": "Reliance Industries share price can rise 32% led by O2C, Jio, Goldman Sachs projects CNBC TV18",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Goldman Sachs projects strong upside led by core segments.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "e621a769ded8f8db",
+   "source": "google_news",
+   "outlet": "CNBC TV18",
+   "title": "Stocks To Buy: Nomura sees 20% upside in its recent EMS bet",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaVI3U3djckdKUjc0aTB0TDFmUlUxODNIMlVkcHNadmhLbWRaS3U2SlFtRkZmdVRNa2Fic1g4Y0pGbWVSNXV5VlZCaGhNbEZENi01ZzhBaG1wNVNLT1BPRkxpX0dwMkVzVktBTHJFc2w3Zm1pTVZxczVBQW5fZ25BY255WE9TQlpYc0g5ZkJ4Qks2UE9Mc3FkNEV5TXE1VnA3b0pqRW9IdmhEWnU2ZTVPOHZXVldYNU5kS1NaM3BiWXByUDjSAcgBQVVfeXFMTU5zNkN3Nzl1emtFdG1BeEo3QmM4WDY3TGthMHZ5cjZ1QndQLXgxcmN0ZE5DNWJkbDUxZkxwUlN5RW1oTjlFaTR5SkJSMjlBU3lSN01DcFVFVkgzTlFteTdNOElaUDNTS0E0eHppYjNKdnZnZFRQcmNObGtOMU5rRm45WDFOcjE5MWtGYXk1QV9abm1fZWtPU19HdXRBblc1dDB1bjU1bnNqMU5SVm1XQ00xODdKVzFETU1HZ2Vxb2sxSXZNRGE4cDY?oc=5",
+   "published": "2026-12-07T12:12:10+05:30",
+   "summary": "Stocks To Buy: Nomura sees 20% upside in its recent EMS bet CNBC TV18",
+   "symbols": [],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Nomura sees strong upside in electronic manufacturing services.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "745c86141a6c3a41",
+   "source": "google_news",
+   "outlet": "Moneycontrol.com",
+   "title": "Buzzing Stocks: SpiceJet shares fall 5% after Q4 losses; Brainbees Solutions declines 3% on...",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSHg0bUo0bkJkZHc4eXBLZS1Od2E5eTRJb2p1bjJHV3RSMThrYW5MREcyQ2RMX2FyU0JVbzRSbmNpbWVVSDNSbUZ5RUpHb3hXei05LURZWnlQYVA4MzB0N3RQbGpVM2VvcE03WkFudG9MUE1ZWnBzbG1FQnRtamxmVGpCeVg1QzU3M3FLTlViaHl5Q00xZmJSVXdsN3lRQU51bExuR0FXcFpNc2cxWThYTWZxZFp1REZwY0xaQXA3TlRvc05wNHlvVEl1UVIyNllYYVJROWxCOWhvc0dMV2RkZDluYVRFd0ZkaFVXUWhzcHhaVkJZUWxNR0JxWnBiY1ZmR3dWQWdsUVpGU2xRSW1N0gGUAkFVX3lxTE05MjFsT3NXR0R1bWJXbHNJbHE5dHluXzlJVTJBNjRWNTE5S3Z3ZFF3WmZBekFHWENVbXFkY01fZGd2bkdNVUp1Q21udXR2ZVY0YmFYM3JrM2R0cVZteng5NTFWTmE0Tnl1MHRONmkwTllNRmVsckVGVU5qVzNwQ0tvS0FjX21sQ1RDcklyM1NOQWRhX014bzU2MWhFT3BEZ0RVaktoM3VWdzBLSzUzNlVISDhwWGxPTEdfYnFaUHVMT00yNE9qWWppTjlkM0IyR3VyUURidXQyX01wdjNoSVcxTHhteWx6d20tcWY0S214MVNKSlVldHcyMF9fY3hIV1RxNE80U2dfSnZnVm1RbkZNeG9CNA?oc=5",
+   "published": "2026-12-07T10:18:28+05:30",
+   "summary": "Buzzing Stocks: SpiceJet shares fall 5% after Q4 losses; Brainbees Solutions declines 3% on... Moneycontrol.com",
+   "symbols": [
+    "FIRSTCRY"
+   ],
+   "category": "",
+   "sentiment": -0.7,
+   "impact": 2,
+   "catalyst": "results",
+   "reason": "SpiceJet falls on quarterly losses, Brainbees declines.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "f4db1211b390b252",
+   "source": "google_news",
+   "outlet": "شبكة تواصل الإخبارية",
+   "title": "Home First Shares May Rally Up To 25% On Strong Growth Outlook, Says Motilal Oswal; Check Target Price",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SajVTSnlYVnBWaVBRVHdBcm0tNGNPSGhCdm9HV0x4M2wxWmVWc2NxREdCeVZnbjZUYTJSREpGck1VNTN5RzVfM2phdWNkc2FBN3JN?oc=5",
+   "published": "2026-12-07T07:37:50+05:30",
+   "summary": "Home First Shares May Rally Up To 25% On Strong Growth Outlook, Says Motilal Oswal; Check Target Price شبكة تواصل الإخبارية",
+   "symbols": [
+    "HOMEFIRST"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Motilal Oswal sees strong growth outlook and rally potential.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "0f48ed42108d3a99",
+   "source": "google_news",
+   "outlet": "scanx.trade",
+   "title": "Dalmia Bharat completes JAL asset acquisition, capacity rises to 54.7 MnTPA",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTFRU1hTVmJ0MHlTVmR6X2ItLUpGZGEzZUpiUU8wLUdwSmc1ZnBEWEh2UngtTXE2MFhMeDNUemF4SW9wUmhCbmNvQmdjbzIzeTF0dERLeXlRRnItaU1VRTVnb1lNLW9xdUxKa1hiYl81VG5Qc0wzVEdmeUwxMHhKektEd29FSDdQSnZ1dlN6bzk3QzJGdGhUUUY1Y0ppanlPc09abDRZcUg4ZTdnX3h2bg?oc=5",
+   "published": "2026-12-06T07:11:23+05:30",
+   "summary": "Dalmia Bharat completes JAL asset acquisition, capacity rises to 54.7 MnTPA scanx.trade",
+   "symbols": [
+    "DALBHARAT"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 3,
+   "catalyst": "acquisition",
+   "reason": "Completes JAL asset acquisition, increasing total capacity.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "29271b6e5a3fc2a0",
+   "source": "google_news",
+   "outlet": "The Economic Times",
+   "title": "Morgan Stanley raises Axis Bank share price target by 11% with Overweight rating. Here’s why",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVHVDc3ZIVks2U0JOajMxQnlySEIxV2NBdnowdHNtYVNjZGNBQ0NmdUt0ZHlGRUpnWXlaWEh3RWpJSklKTHY0djdlVEMtRGg3ME82TWNnSnktdkQzTzR3NXlOdUwtam80elV2dnplcmZ1M3BnaktVVmttR0NhMXRjTHpZUktBeGI0ODQ4ZWpEV2xLeGF6aERpbEl1M2NtMnEyUU1pMUVhMnFJSEphNkR6Z09ZYlRUdlYzbzF3X3pmanlSTWRCWVdHQ2VrNjZsUGJSMTJNY3M4azVCdjkwVnhsdk1iSXJ2VlliNzkyZ2JGenc3OExOeWfSAfsBQVVfeXFMUGFRX2ZCT1o0RnQ5YmVTOU5fNDlWUkFIaXg1UnE3bzRSY2M0NzR2Z29CbGJ2MmdZMktMVzc4aEZMRHl1Z3VfcU9Gc2dTbmNWYTQ4M2tKY2Y5TVRyRG45SGJSd29iYUJ3bXhRQ282OC1oR3pMdmg3QjJ1dmpnMFZBVGJRbC1sRWw4Q0pVUmFJb3dYMThlS05FUTJLbXZQMGxyQU9BZVpfTk9LbVlPcUhMWWxEeHlyTFRTX0pOdm5oYk1LakpQN255RW5zREU4dXZrenc3LXBiVkF6MUJfRmFBd3FycVJSak51Tk96RFY5RnJQM3VFUDlNU0dXdDg?oc=5",
+   "published": "2026-12-07T09:19:18+05:30",
+   "summary": "Morgan Stanley raises Axis Bank share price target by 11% with Overweight rating. Here’s why The Economic Times",
+   "symbols": [
+    "AXISBANK"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Morgan Stanley raises target price with an Overweight rating.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "3cc2a4f62bd09910",
+   "source": "google_news",
+   "outlet": "Business Today",
+   "title": "Dixon Technologies shares jump 4% as brokerage sees 28% upside, check target price",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWQ5Zk5FVzgtcDVFc01fd0tlUTZxNnFrYVVWYUszR29SU3ZiWHhNMzlLeVJsME9jUHd5blowajJVTUQzTVdsLVAtTWlSRktPM0dLQzR6NHJmR2I4c0NJTmJwOUVNeGVOTWYwV3pIZlV0NmF6aGh1Wi1qWEc1MExXbTFlc3FSdEpQaURWV0Q3ZUxCclliSGJwenpna3J0eklMQmljMHUweU94VWdZckh0eW51dHozeF9xT29lRTk1NHVuYXdxcVlRMi1KYmVjYXZaZWw5TkNJSFdNNHA3NEVBc9IB5gFBVV95cUxNdkN3aUQyNmJkS1dNVmZZU3BZRVZ0Y1BsY2oyVU9KRXJsRmFEWE9Fc1p2Z2c0VXZjbnpCbDFnTXlOMnRlWThzMHg4a3BOTVhKamJTMW9ybGJSV3BPSVZybDV4SjVNeVVqNWsxeFNNYU9HckpkcVItWnZxWDFic182a1BsQTl5N09hMGtTOFpCVUE5VHlweFJONmxad2lhWFQ0T0FhVDJ6clVOVzhIN2lHaVhJVXphMC1HejVlNXcxeTI4T21aR3dQdkQzempZd2NTLTQxaVVWRTJiWVdMbnJsUWotZUQzdw?oc=5",
+   "published": "2026-12-07T12:35:10+05:30",
+   "summary": "Dixon Technologies shares jump 4% as brokerage sees 28% upside, check target price Business Today",
+   "symbols": [
+    "DIXON"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Brokerage expects significant upside, driving share price up.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "6226f16f167a0847",
+   "source": "google_news",
+   "outlet": "NDTV Profit",
+   "title": "Stock Picks Today: Eternal, Poonawalla Fincorp, Syrma, Jio Platforms, Adani Ports And More On Brokerages' Radar",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSFJYdVRRV05lc1B1R0xDTWNGV29MR0I3bVlkc2t1aVlvNHpVMXFPRmFnNV9qSG5XMHJ6UDJqYlVWLXBYdUdhUzR4Q1pyU3VIUW1MaDNSOHFKNDFHeFB2bWNySnpaN2czVW5TdnM0bW5wcm8wZEV3aWtYbW51TUhEdUM1dUZqVFc2eUFsVlJqbDltUUJIbGNDSGlZQXNwNEM0b19WZi1Wdy1LanZDZVlDaEZfamFBMHhxQ3gzMlFJc1lrc3VCZDlVeFU3X2NjNnlpWTFkT0pLSWlSZWVWSU1ROXlJc05xc3FabWZ6LXpEZ3hKV2JfOHUxaXVjV1pOaHJvcm9NMXhkcFgyN3p6WUdYb0VyOEV0Sl8xQzdZNFNUb9IBpwJBVV95cUxNOENueDFwTEVUYWlPTjJSQTAxZGF1cVl4VXdDYnFETVBFMDltMVk3RVdYRTYtYXVxY1A4Zkd4cUFIN1NDTENTcDdKcTBzS09PYTJ0b1VMZ29DWXltaktzRkxqaWNCTjZ6bm1lUU5Vb0JCOFhrWXZqSnctUldNelJTZ3JBRWVCSWhmV3AwdldRQnhfalBwZW9zcFE4eG9DMGxOTWNWMnNPMkd2T0JtTEUyc1ozUmRieXZ2OExFZ0piMVo2VkoxZGd4ZVNPOXlnc1IwZzlnS3oxS2RNc1JFbWppQU12MExIZFJCSWJVelF3Zi1ENlRPZ1dNS1BoaEVZUUZlOEpnT09oTWo1OUdHaERENjBVUjAyZUtHUlM5SGNBV1BfamZDRkJB?oc=5",
+   "published": "2026-12-07T06:44:22+05:30",
+   "summary": "Stock Picks Today: Eternal, Poonawalla Fincorp, Syrma, Jio Platforms, Adani Ports And More On Brokerages' Radar NDTV Profit",
+   "symbols": [
+    "POONAWALLA",
+    "ADANIPORTS"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 1,
+   "catalyst": "upgrade",
+   "reason": "Featured on brokerage radar with positive stock picks.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "d0bd9f4f0e94cc69",
+   "source": "google_news",
+   "outlet": "شبكة تواصل الإخبارية",
+   "title": "Ather Energy, Sona BLW, Sansera: Nomura Raises Targets On 3 EV-Linked Stocks",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Vc05iUG9lWVdPN0xSRHJNZDVERlNoZ0NUQkJBSnZqZkh2dWNkRkZfQWlBeFljRTkxMmJNc0xlcExGUlNKM2tMMkJtUzZCS2ZQRzBB?oc=5",
+   "published": "2026-12-07T10:00:55+05:30",
+   "summary": "Ather Energy, Sona BLW, Sansera: Nomura Raises Targets On 3 EV-Linked Stocks شبكة تواصل الإخبارية",
+   "symbols": [
+    "SONACOMS",
+    "SANSERA"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Nomura raises price targets on EV-linked automotive stocks.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "fc6f36a179b449b2",
+   "source": "google_news",
+   "outlet": "NDTV Profit",
+   "title": "V-Guard Industries: Nirmal Bang Trims Target Price But Remains Bullish; Here's Why",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTEtabm8xNGlrWWtMLW1uODFxZUpiQWtkcHotZURxZ1JGcGg3WUU0djRpbFRmdkxfQ0FYR1BCM1FJOEZUZjlRVnY5SkVwNTAydXBWa2RrS1RJUlpaQlUxOW1rX0FlYjZLcXhvUXR3SkdTWnNqRTlEYzNXYXVVT1NScTNIMW5yd19SejFQVjVJaDQ2Ukh0ekxHdzk2NFRDclJ4dDJ5UkVOU2RQZW41dGlvUGxVTjZ4V0NsWE9NUFpWb1czR05pZ25FRkVB?oc=5",
+   "published": "2026-12-07T08:58:46+05:30",
+   "summary": "V-Guard Industries: Nirmal Bang Trims Target Price But Remains Bullish; Here's Why NDTV Profit",
+   "symbols": [
+    "VGUARD"
+   ],
+   "category": "",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "upgrade",
+   "reason": "Target price trimmed by Nirmal Bang, but remains bullish.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "ccf14142d3ce7482",
+   "source": "google_news",
+   "outlet": "Trade Brains",
+   "title": "Telecom Stock to Buy Now for an Upside of 40%; Recommended by Nomura",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXI3NHdNVG52Ni1MUE1PTXdQd2t5M2hmVzBuZXptNFJGWHdYS2pFQWU0SUJzUU9KSS12YWNRc1o5azVSNEcxakZnTnJxdVpUY0FURWt5S3pfUVRtY1Q3b0lrVGJVd0tNbzBOM0tkclZ4VWNfbHNOY2dSdlZicWFSVkg4MC1IcGh2R19RNlBTZVg1TUVXbXhoLWFnSXprejdvYkd5VlBXNGV6ckNrRG43aG5JNA?oc=5",
+   "published": "2026-12-07T08:30:37+05:30",
+   "summary": "Telecom Stock to Buy Now for an Upside of 40%; Recommended by Nomura Trade Brains",
+   "symbols": [],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Nomura recommends a telecom stock with high upside potential.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "dceb5725db77b7de",
+   "source": "google_news",
+   "outlet": "The Financial Express",
+   "title": "HAL, BEL to L&T: Citi names top defence sector picks; sees up to 23% upside",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTFIZE9iNjM2UHVVLWRMdmYtN0hiaTFHRkVSOE5jZmR4dDhtcUpsU3U1VjFKQ3paVm5XdjQ2a2FPTGpCaXo5N3VieHVhaWRia2JYelVxbGZ6cFBocGFGaFZsVXRJTDI4QjhOSW83blc5QVJhMVVSMTJFbkFGY2NTREhQY3lsZHlBSmZralBhV2tTTWlpWkpVMHlOT0NlMDlLNDhQRkZOejNJMnhtTWhLZk1HN3JMdXRTcHpsN3dFVdIBxgFBVV95cUxOemlkUjJQQzRLUENaWWtfRFYxN2MwcjVNVlh6RXdfdm1ITk9PdUdhV0lCbTRQUnpwc0dSdlRjSEM1OV9zQ0d5UEsxNzRZalhsMGM4WDctbklMZ3VYYldqMklRS2E5akFQUTRORURoY1FoUzBwWUM5aUExTEZwcUpQTEJaajFoQ1Qxcm9odHhKRmc0SHBndTRFXzgyNEUzbFJCUWdKX2pqUlNpR0pLajlRa0szUGhaa2FHYkdiT3FMSThhZ2YzNXc?oc=5",
+   "published": "2026-12-07T12:36:29+05:30",
+   "summary": "HAL, BEL to L&T: Citi names top defence sector picks; sees up to 23% upside The Financial Express",
+   "symbols": [
+    "HAL",
+    "BEL",
+    "LT"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Citi names top defense and infrastructure sector picks.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "d1e04a61eeb3b8cd",
+   "source": "google_news",
+   "outlet": "ET Now",
+   "title": "Stocks to BUY, SELL or HOLD Today, December 07: Axis Bank, ICICI Bank, Home First Finance, others",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON1VZYko1bXRqM0JIR0hGTDdERjlfZ3djY1ByMndrMmFPTE5rN3BVdG00QzdsWTBqRlRsS1ZnbG91WVFpRFE0bk00WjZUb3I0UXU3TGw2QWFPZ2czRjJVZ2VYYzBTa0REa3lVeDlGMmVMRlI5OERQeDJvVmVLMHdjQzMxOGYwam5wLXU0TDVUQ0prZ0s2cDVFaVczdjZKWFZVeWY1Mk55OXpFZnR5RHJSTlBLS1M0Zi1MY2dyOFZtWXNYREk5SUpsQ2lRVGJYNWVDcm1nY2xzM2huZzjSAeABQVVfeXFMTUl3OVMtU3RuZUtkSFk4RTRUZGZVSHZxYmRraVFpeFJ6alJVdkNMTU1COXFzNnVvY2phV2VXNUIteG1CbmwtSzROWTZjR01LS1NLS1hFVGxyR2FmTUhRQVZvLU55VFN5MTY2Y2lpMkRfbEk4ODEwT0xiaGM3NmdmTGVhcG5rMklNdjNWNl9NcVIwbVg0Q1d4dHZVTDgwYmhkMTlrc2NXUHdKbkxKVmJ5WTZUcXBFbXJyR1I5NmtRN2x1ZnY5Z2xGRXRWeW8xYmJfdWV2eS1OUUFZbkE3bVJmOXA?oc=5",
+   "published": "2026-12-07T08:23:53+05:30",
+   "summary": "Stocks to BUY, SELL or HOLD Today, December 07: Axis Bank, ICICI Bank, Home First Finance, others ET Now",
+   "symbols": [
+    "AXISBANK",
+    "ICICIBANK",
+    "HOMEFIRST"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Featured in daily stock trading recommendations and watchlists.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "46bb19a5cef06206",
+   "source": "google_news",
+   "outlet": "The Financial Express",
+   "title": "L&T, CG Power to BEL: Macquarie sees up to 33% upside in select power, defence stocks",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHR1dnlteVpiNEF4aU95bWtFdzlkVTNfaC12Z1ZmaXVPb3o2VDFLemlGaGNLd3hXRzdmS08xdHFOSE1YVVVvcWQ0ZXNZaWpsX0FYNGdjYnI3SFJwTGRkQWlULV9qV3pmVWQwMEQ2QXdLMHF4cThncm85TnpqZWdQLWJ4UFI2dUJQQnRWQ0hNTkpMSE5jYnJISHE2OVRJeUdlN2R5WUsxdDExV1VOTHJhNDZwVnpUczVmTXNIdjJTMVNjUENJODB1cXJVUDBhNjJKcDE40gHTAUFVX3lxTE80dHV2eW15WmI0QXhpT3lta0V3OWRVM19oLXZnVmZpdU9vejZUMUt6aUZoY0t3eFdHN2ZLTzF0cU5ITVhVVW9xZDRlc1lpamxfQVg0Z2NicjdIUnBMZGRBaVQtX2pXemZVZDAwRDZBd0swcXhxOGdybzlOemplZ1AtYnhQUjZ1QlBCdFZDSE1OSkxITmNickhIcTY5VEl5R2U3ZHlZSzF0MTFXVU5McmE0NnBWelRzNWZNc0h2MlMxU2NQQ0k4MHVxclVQMGE2MkpwMTg?oc=5",
+   "published": "2026-12-07T10:32:47+05:30",
+   "summary": "L&T, CG Power to BEL: Macquarie sees up to 33% upside in select power, defence stocks The Financial Express",
+   "symbols": [
+    "LT",
+    "CGPOWER",
+    "BEL"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Macquarie sees strong upside potential in select power and defense stocks.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "7c9cea45e6f13335",
+   "source": "google_news",
+   "outlet": "Business Upturn",
+   "title": "Stocks to watch on brokerages today, December 7: ICICI Bank, Sona Comstar, Adani Ports, Eternal and more in focus",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTGlzbHlJUjAtSThDWXZJT0tXd2VIVzc4c1JrZUZlbVd1bmlxc1BiOFVUcHZITlRGM1RvcEZFdWx5R2tSNFRSSk90ck1rYU1TZ1gyWFdsM0lmUk1BZnJlUUVqMUZGOUo4bzdLTHpBYktJM0hKelhZbzZma3VnXzZxTmdmcGF0d1l0QVdxSVdTVHBqaXoyS0ttUW9jMkppeGVMZ3cybWdteEJSamJMVldLcmhhUlJyQUVNa2YzSnpJR0J1ZDFyU0RnWUVHZmNUcE9fS0locm84YkJtZDQwTjJwaHFYVWNhcGV6STZsVDVldjJzbTU5ampPb0JjVy1fa0VOYXc?oc=5",
+   "published": "2026-12-07T08:16:10+05:30",
+   "summary": "Stocks to watch on brokerages today, December 7: ICICI Bank, Sona Comstar, Adani Ports, Eternal and more in focus Business Upturn",
+   "symbols": [
+    "ICICIBANK",
+    "SONACOMS",
+    "ADANIPORTS"
+   ],
+   "category": "",
+   "sentiment": 0.2,
+   "impact": 1,
+   "catalyst": "buzz",
+   "reason": "Featured in brokerage watchlists for upcoming trading sessions.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "d85699c802c178e9",
+   "source": "google_news",
+   "outlet": "Business Today",
+   "title": "RIL shares: Goldman Sachs expects 32% upside; bets big on O2C business, Jio Platforms",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeTQ1VHlld1M0WUNibDBfUDNyemYwYWRCV21WdElVR1JIQ244c2pPTlBUb0VVMl9CYmUtbzVubHNYWU9rSTBhRUdPd0p1VUNIRFFtM2ZyanRBcThlQWROSkZRUUFTLVFjbDkxRTktV3JZZUl6emdOSnBRMWU1Yi1TcXJzZE9wc1N1MTJucU1wR1ppV0drSzVvVE9HZGJPck1VTnhLbFlYcjNjcjRheWxfNy1sdVpfcmEyNnpCaHdHTkZEYWZOLXIxTGNjLU1kZ0g3dEtYaEFWSko5LWhmbkFkbEFxdXZjd1l20gHoAUFVX3lxTE15NDVUeWV3UzRZQ2JsMF9QM3J6ZjBhZEJXbVZ0SVVHUkhDbjhzak9OUFRvRVUyX0JiZS1vNW5sc1hZT2tJMGFFR093SnVVQ0hEUW0zZnJqdEFxOGVBZE5KRlFRQVMtUWNsOTFFOS1XclllSXp6Z05KcFExZTViLVNxcnNkT3BzU3UxMm5xTXBHWmlXR2tLNW9UT0dkYk9yTVVOeEtsWVhyM2NyNGF5bF83LWx1Wl9yYTI2ekJod0dORkRhZk4tcjFMY2MtTWRnSDd0S1hoQVZKSjktaGZuQWRsQXF1dmN3WXY?oc=5",
+   "published": "2026-12-07T09:23:00+05:30",
+   "summary": "RIL shares: Goldman Sachs expects 32% upside; bets big on O2C business, Jio Platforms Business Today",
+   "symbols": [
+    "RELIANCE"
+   ],
+   "category": "",
+   "sentiment": 0.8,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Goldman Sachs issued a positive target highlighting strong growth.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "de050182b3d3aa0a",
+   "source": "google_news",
+   "outlet": "Trade Brains",
+   "title": "VA Tech Wabag and 4 Other Stocks to Buy for an Upside of Up to 53%",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUUJoM29QQl9NWWpzTUNwXzFNMWVPNVZYVGR5d1p5VkNCZkI1QzVQSVlBVURJdHJNdnVMRXMxUEhua0xBaDd5ZWVZQ0xxa2lKOWs3S2xjOWVmRjF1OTlpdXJTQzUtZ29xeDNBS3BJSER5bDdDX0FRTGpBRXo5ekExY1hvUGFaS3B5dG9Od0ZlOUtRLWd4VEhpRktKTkI1Sm5DZ3lXVFVqY0h2a3JybmFWR1pB?oc=5",
+   "published": "2026-12-06T19:00:37+05:30",
+   "summary": "VA Tech Wabag and 4 Other Stocks to Buy for an Upside of Up to 53% Trade Brains",
+   "symbols": [
+    "WABAG"
+   ],
+   "category": "",
+   "sentiment": 0.6,
+   "impact": 1,
+   "catalyst": "upgrade",
+   "reason": "Recommended by analysts for potential upside gains.",
+   "classified_by": "gemini"
+  },
+  {
+   "id": "0a093f5bc63c71e1",
+   "source": "google_news",
+   "outlet": "TopNews",
+   "title": "Arvind SmartSpaces Share Price Target at Rs 1,000: Motilal Oswal Financial Services",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVFLdTBmVzc3SHFidjRwcGNHeDE5cFRwZWxabjN1LTZCMU5YM0R0ZnotT0lwQ0h0ZnR0SDF1X0xqeC0zMzR3OUt4bU40U3dFci1sYkVNSGpWNmFrc3l6MVJzdjdjYVlPODBSVk51SWR5alNJLWdad1F3V0lra01pdldGOUlUR3dVX0VSTHVfcUhEb21nLVNIakp3VTZGQ2cwaWMtb05NZ2k?oc=5",
+   "published": "2026-12-06T12:08:35+05:30",
+   "summary": "Arvind SmartSpaces Share Price Target at Rs 1,000: Motilal Oswal Financial Services TopNews",
+   "symbols": [
+    "ARVSMART"
+   ],
+   "category": "",
+   "sentiment": 0.7,
+   "impact": 2,
+   "catalyst": "upgrade",
+   "reason": "Motilal Oswal issues a positive share price target.",
+   "classified_by": "gemini"
+  }
+ ],
+ "brief": "At 2 PM IST, the NIFTY 50 is up 0.22 percent, the Sensex is up 0.20 percent, and the NIFTY Bank is down 0.34 percent. For your delivery trades today, top-scoring picks include HGINFRA at 79, COFORGE at 58, and APOLLO at 56. Keep these market movements in mind as you plan your exits for a 1 percent gain tomorrow.",
+ "track_record": {
+  "days": 30,
+  "picks": 215,
+  "pick_hits": 149,
+  "pick_hit_rate": 69.3,
+  "other_hit_rate": 67.7
+ }
+}
